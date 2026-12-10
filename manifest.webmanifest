@@ -2,7 +2,7 @@
   "id": "./",
   "name": "つぶいろ — ドット絵エディター",
   "short_name": "つぶいろ",
-  "description": "画像からドット絵を作り、レイヤー編集・PNG・プロジェクト保存できるエディター。",
+  "description": "PC・iPhone向けドット絵エディター。画像生成・レイヤー編集・PNG・プロジェクト保存対応。",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",

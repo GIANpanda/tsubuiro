@@ -7,12 +7,14 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="つぶいろ">
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>つぶいろ | Pixel Art Editor — v1.38</title>
+<meta name="theme-color" content="#26232d">
+<title>つぶいろ | Pixel Art Editor — v1.40</title>
 <style>
 :root{color-scheme:dark;--bg:#101317;--panel:#1b2027;--panel2:#242b35;--line:#343d49;--text:#e8edf4;--muted:#9ba8b8;--accent:#80b7ff;--accent2:#273c55;--danger:#f08a8a}
 *{box-sizing:border-box}html,body{min-height:100%;margin:0;font-family:system-ui,-apple-system,"Yu Gothic UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;background:var(--bg);color:var(--text)}button,input,select{font:inherit}button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:7px;padding:7px 10px;cursor:pointer;min-height:33px}button:hover{border-color:#72879b}button:disabled{cursor:not-allowed;opacity:.45}button.active{border-color:var(--accent);background:var(--accent2);color:#cce3ff}button.primary{background:#3979bc;border-color:#4f8dcc;color:#fff;font-weight:700}button.danger{color:#f0a4a4}input,select{background:#10151c;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-height:33px}input[type=checkbox],input[type=range]{min-height:0;accent-color:var(--accent)}input[type=color]{padding:2px;height:34px;width:52px;cursor:pointer}.app{display:flex;flex-direction:column;min-height:100vh}.head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:11px 17px;background:#181d23;border-bottom:1px solid var(--line)}.brand{font-size:17px;font-weight:800;letter-spacing:.07em}.brand small{color:var(--muted);font-size:11px;font-weight:500;letter-spacing:0;margin-left:10px}.head-actions,.buttons{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.layout{display:grid;grid-template-columns:290px minmax(400px,1fr) 270px;gap:10px;padding:10px;flex:1;min-height:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;min-width:0;overflow:hidden}.section{padding:12px;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}h2{font-size:13px;margin:0 0 12px;font-weight:750;letter-spacing:.03em}h3{font-size:12px;margin:12px 0 7px;color:#bac6d5}p.help,.hint{font-size:11px;color:var(--muted);line-height:1.65;margin:7px 0}.field{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:8px;font-size:12px}.field label{flex:0 0 auto}.field input[type=number]{width:80px}.field select{max-width:165px}.num{display:flex;gap:3px}.num button{padding:4px 9px;min-width:27px}.num input{width:59px!important;text-align:center;font-variant-numeric:tabular-nums}.source-wrap{background:#111820;border:1px solid var(--line);border-radius:7px;overflow:hidden;position:relative;min-height:150px}.source-wrap canvas{width:100%;height:225px;display:block;touch-action:none;cursor:crosshair}.source-zoom{display:flex;align-items:center;gap:5px;margin-top:8px}.source-zoom input[type=range]{min-width:35px;width:100%;flex:1}.source-zoom button{padding:4px 7px;min-width:31px}.source-zoom span{font-size:11px;min-width:40px;text-align:right;color:#b7cce2;font-variant-numeric:tabular-nums}.source-info{font-size:10px;color:var(--muted);margin-top:6px;min-height:14px}.crop-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.crop-grid label{font-size:11px;color:var(--muted)}.crop-grid input{width:100%;font-size:12px}.center{display:flex;flex-direction:column;min-height:560px}.editor-tools{display:flex;flex-wrap:wrap;gap:5px;padding:10px;border-bottom:1px solid var(--line)}.tool-btn{padding:6px 9px;min-width:60px;font-size:12px}.tool-btn strong{display:block;font-size:12px}.tool-btn small{font-size:10px;color:var(--muted)}.editor-area{flex:1;min-height:400px;overflow:auto;display:flex;align-items:flex-start;justify-content:flex-start;padding:26px;background-color:#171b21;background-image:linear-gradient(45deg,#20262f 25%,transparent 25%),linear-gradient(-45deg,#20262f 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#20262f 75%),linear-gradient(-45deg,transparent 75%,#20262f 75%);background-size:26px 26px;background-position:0 0,0 13px,13px -13px,-13px 0;scrollbar-color:#4c5967 #181d24}.canvas-holder{margin:auto;flex:none;border:2px solid #9ab0c8;line-height:0;box-shadow:0 15px 45px #0008}.canvas-holder canvas{display:block;touch-action:none;cursor:crosshair;image-rendering:pixelated}.canvas-foot{padding:8px 11px;display:flex;gap:13px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}.canvas-foot label{display:flex;gap:4px;align-items:center}.canvas-foot input[type=range]{width:112px}.status{margin-left:auto}.palette{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.swatch{aspect-ratio:1;padding:0;border:2px solid #526070;border-radius:6px;position:relative;min-height:28px;background-color:transparent;background-image:linear-gradient(45deg,#73808c 25%,transparent 25%),linear-gradient(-45deg,#73808c 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#73808c 75%),linear-gradient(-45deg,transparent 75%,#73808c 75%);background-size:12px 12px;background-position:0 0,0 6px,6px -6px,-6px 0}.swatch span{position:absolute;inset:3px;border-radius:2px}.swatch.active{border-color:white;box-shadow:0 0 0 2px #69baff}.swatch.transparent:after{content:'／';font-size:21px;position:absolute;left:0;right:0;top:0;bottom:0;display:grid;place-items:center;color:#f4b0b0}.layer-list{display:flex;flex-direction:column;gap:5px;max-height:260px;overflow:auto}.layer{display:flex;align-items:center;gap:6px;background:#171c23;border:1px solid #36404b;border-radius:7px;padding:5px}.layer.active{border-color:var(--accent);background:#233144}.layer>button{padding:4px;min-width:28px;font-size:12px}.layer span{cursor:pointer;min-width:0;flex:1;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.layer input[type=checkbox]{width:15px}.layer-name{font-weight:600}.layer .layer-count{flex:0 0 auto;font-size:10px;color:var(--muted);white-space:nowrap}.shape-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shape-controls>label{font-size:11px;color:var(--muted);display:flex;flex-direction:column;gap:4px}.shape-controls input,.shape-controls select{width:100%}.full{width:100%}.msg{background:#172a38;color:#c6e1ff;border-left:3px solid #6ca9ed;border-radius:4px;padding:8px 10px;margin-top:10px;font-size:11px;line-height:1.45;min-height:35px}.hr{height:1px;background:var(--line);margin:11px 0}.file-like{position:relative;overflow:hidden}.file-like input{position:absolute;inset:0;opacity:0;cursor:pointer}.side-controls{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}.side-controls button{flex:1}.muted{color:var(--muted)}.kbd{font-family:monospace;background:#303947;padding:1px 4px;border-radius:3px}.footer{padding:7px 16px;font-size:11px;color:#8593a4;border-top:1px solid var(--line)}@media(max-width:1150px){.layout{grid-template-columns:245px minmax(300px,1fr) 225px}.palette{grid-template-columns:repeat(6,1fr)}}@media(max-width:850px){.layout{grid-template-columns:1fr}.center{order:0;min-height:500px}.left{order:1}.right{order:2}.source-wrap canvas{height:250px}.editor-area{min-height:340px}.head-actions button{font-size:12px}}
@@ -1029,14 +1031,154 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
  .head{border-color:#50495a!important}
 }
 @media(prefers-reduced-motion:reduce){button{transition:none!important}}
+
+/* v1.40: dedicated, touch-first mobile skin. All desktop behavior is unchanged. */
+.phone-head,.phone-canvas-controls,.phone-dock,.phone-sheet-scrim,.phone-sheet-host,.phone-menu-extras{display:none}
+@media (max-width:720px), (pointer:coarse) and (max-width:950px){
+ html,body{width:100%;height:100%;min-height:100%;overflow:hidden;overscroll-behavior:none}
+ body{--phone-top:calc(55px + env(safe-area-inset-top,0px));--phone-bottom:calc(192px + env(safe-area-inset-bottom,0px))}
+ .app{position:fixed;inset:0;min-height:0!important;height:100dvh!important;overflow:hidden}
+ .head,.mobile-tabs,.canvas-foot,.footer{display:none!important}
+ .phone-head{position:fixed;display:flex;align-items:center;justify-content:space-between;gap:8px;top:0;left:0;right:0;height:var(--phone-top);padding:env(safe-area-inset-top,0px) 13px 0;z-index:52;background:#27242d;border-bottom:1px solid #494251;box-shadow:0 5px 15px #0c0a1099}
+ .phone-logo{display:flex;align-items:center;gap:7px;min-width:0;white-space:nowrap}
+ .phone-logo-mark{display:grid;grid-template-columns:repeat(2,9px);grid-template-rows:repeat(2,9px);gap:2px;flex:none}
+ .phone-logo-mark i{background:#c7a5ee;border-radius:2px}.phone-logo-mark i:nth-child(2){background:#e2d0f5}.phone-logo-mark i:nth-child(3){background:#776c86}.phone-logo-mark i:nth-child(4){background:#e0abc6}
+ .phone-brand{font-size:17px;font-weight:800;letter-spacing:.03em;color:#f0eaf5}
+ .phone-version{font-size:10px;font-weight:600;color:#8d8397}
+ .phone-head-actions{display:flex;align-items:center;gap:2px;flex:none}
+ .phone-head-actions button{width:39px;min-width:39px;height:40px;min-height:40px;display:grid;place-items:center;padding:7px;border:0;background:transparent!important;box-shadow:none!important;border-radius:9px}
+ .phone-head-actions button:disabled{opacity:.32}.phone-head-actions button:active{background:#484051!important}
+ .phone-head-actions button svg{width:20px;height:20px;pointer-events:none}
+ #phoneSave{color:#d7b9f5}
+ .layout,.layout>.center{display:block!important;position:fixed!important;inset:0!important;width:100%!important;height:100dvh!important;min-height:0!important;max-height:none!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;pointer-events:none}
+ .editor-area{display:block!important;position:fixed!important;inset:0!important;width:100%!important;height:100dvh!important;min-height:0!important;max-height:none!important;padding:0!important;margin:0!important;overflow:hidden!important;pointer-events:auto}
+ .editor-area:before{display:none!important}
+ .canvas-holder{pointer-events:auto}
+ .phone-canvas-controls{position:fixed;top:calc(var(--phone-top) + 9px);left:10px;right:10px;display:flex;align-items:center;justify-content:space-between;gap:5px;z-index:34;pointer-events:none}
+ .phone-canvas-controls button{pointer-events:auto;border:1px solid #4b4454!important;background:#2e2934ed!important;color:#dfd8e7;box-shadow:0 4px 14px #0006!important;padding:0!important;min-height:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:9px}
+ #phoneLayerStatus{max-width:40%;min-width:95px;gap:6px;padding:0 9px!important;font-size:11px;font-weight:600}
+ #phoneLayerStatus svg{width:17px;height:17px;flex:none;color:#c8a6eb}
+ #phoneLayerName{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .phone-zoom{display:flex;align-items:center;gap:3px;pointer-events:auto;border:1px solid #4b4454;border-radius:10px;padding:3px;background:#26222ced}
+ .phone-zoom button{min-width:34px;width:34px;height:33px;min-height:33px;border:none!important;background:#3a3443!important;box-shadow:none!important;font-size:19px;font-weight:450}
+ .phone-zoom #phoneFit{margin-left:3px}.phone-zoom #phoneFit svg{width:17px;height:17px}
+ #phoneZoomValue{font-size:11px;min-width:41px;text-align:center;color:#c9bfd4;white-space:nowrap;font-variant-numeric:tabular-nums}
+ .phone-dock{position:fixed;display:flex;flex-direction:column;bottom:0;left:0;right:0;z-index:52;height:var(--phone-bottom);padding:5px 10px env(safe-area-inset-bottom,0px);gap:5px;border-top:1px solid #50465a;background:#26232d;box-shadow:0 -8px 30px #0b0910a6;pointer-events:auto}
+ .phone-palette-heading{display:flex;align-items:center;justify-content:space-between;height:19px;flex:none;color:#c6bdcf;font-size:11px;font-weight:700;padding:0 3px}
+ .phone-palette-heading button{border:0;background:transparent!important;box-shadow:none!important;padding:0 3px;min-height:20px;font-size:11px;color:#cfb1ed!important;font-weight:700}
+ .phone-palette-heading button span{font-size:16px}
+ #mobilePalette{position:relative!important;display:flex!important;flex:0 0 39px!important;left:auto!important;bottom:auto!important;transform:none!important;width:100%!important;max-width:none!important;height:39px!important;min-height:39px!important;margin:0!important;padding:0 2px 2px!important;gap:7px!important;overflow-x:auto!important;overflow-y:hidden!important;background:transparent!important;border:none!important;border-radius:0!important;box-shadow:none!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-x}
+ #mobilePalette::-webkit-scrollbar{display:none}
+ #mobilePalette .swatch{width:35px!important;height:35px!important;min-width:35px!important;min-height:35px!important;flex:0 0 35px!important;border-radius:7px!important;touch-action:manipulation}
+ .phone-main-tools{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;flex:none;height:56px}
+ .phone-main-tools button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:56px;padding:5px 0 3px;background:#37323e!important;border:1px solid #4a4352!important;border-radius:9px!important;box-shadow:none!important;color:#ddd5e6!important}
+ .phone-main-tools button svg{width:21px;height:21px;pointer-events:none}.phone-main-tools button span{font-size:10px;line-height:1.1;white-space:nowrap;font-weight:600;pointer-events:none}
+ .phone-main-tools button.active{background:#c7a5ee!important;border-color:#e3d0ff!important;color:#211a29!important}
+ .phone-bottom-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;flex:1;min-height:0;padding-top:5px;border-top:1px solid #443c4c}
+ .phone-bottom-tabs button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;min-width:0;min-height:45px;padding:2px;border:0;background:transparent!important;box-shadow:none!important;color:#aaa2b5!important;border-radius:9px!important}
+ .phone-bottom-tabs button svg{width:19px;height:19px;pointer-events:none}.phone-bottom-tabs button span{font-size:10px;white-space:nowrap;font-weight:600}
+ .phone-bottom-tabs button.active{color:#d6b6f8!important;background:#40354c!important}
+ .phone-sheet-scrim{position:fixed;display:none;inset:0;background:#0b0814ae;z-index:68;touch-action:none}
+ .phone-sheet-host{display:block;position:fixed;inset:0;z-index:72;pointer-events:none}
+ body.phone-sheet-open .phone-sheet-scrim{display:block}
+ .layout>.left,.layout>.right,#phoneSheetHost>#sourcePanel,#phoneSheetHost>#layersPanel,#drawingSettings,#toolset,.action-popover,#overviewPanel{
+   display:none!important;position:fixed!important;z-index:75!important;
+   top:auto!important;left:0!important;right:0!important;bottom:0!important;
+   width:100%!important;max-width:none!important;max-height:min(78dvh,calc(100dvh - var(--phone-top) - 8px))!important;
+   height:auto!important;min-height:0!important;margin:0!important;
+   padding:0 0 calc(12px + env(safe-area-inset-bottom,0px))!important;
+   overflow-y:auto!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+   border:1px solid #65566c!important;border-bottom:0!important;border-radius:17px 17px 0 0!important;
+   background:#28242f!important;box-shadow:0 -12px 42px #050407cc!important;pointer-events:auto!important;
+ }
+ .layout>.left.is-open,.layout>.right.is-open,#phoneSheetHost>#sourcePanel.is-open,#phoneSheetHost>#layersPanel.is-open,#drawingSettings.is-open,#toolset.is-open,.action-popover.is-open,#overviewPanel.is-open{display:block!important}
+ #toolset.is-open{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important;padding:12px 12px calc(18px + env(safe-area-inset-bottom,0px))!important;align-content:start;flex-direction:unset!important}
+ #toolset .floating-title{grid-column:1/-1!important;font-size:15px!important;min-height:40px;display:flex;align-items:center;justify-content:space-between}
+ #toolset .tool-btn{min-height:57px!important;min-width:0!important;font-size:12px!important;padding:6px!important}
+ #toolset .tool-btn strong{font-size:12px!important}
+ #toolset .shape-group{display:contents!important}
+ #toolset .shape-list.is-open{display:contents!important}
+ #toolset #toggleShapes{min-height:57px!important}
+ #drawingSettings,#sourcePanel,#layersPanel{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))!important}
+ #drawingSettings .panel-top,#sourcePanel .panel-top,#layersPanel .panel-top{position:sticky!important;top:0!important;z-index:4!important;min-height:47px!important;padding:10px 15px!important;font-size:14px!important}
+ #sourcePanel .section h2,#drawingSettings .section h2,#layersPanel .section h2{font-size:12px!important;min-height:43px!important;padding:14px 42px 12px 16px!important}
+ #sourcePanel .section-content,#drawingSettings .section-content,#layersPanel .section-content{padding:12px 16px 15px!important}
+ #sourcePanel button,#drawingSettings button,#layersPanel button,#filePanel button{min-height:42px;font-size:13px}
+ #sourcePanel input,#drawingSettings input,#layersPanel input,#sourcePanel select,#drawingSettings select,#layersPanel select{font-size:16px}
+ #layersPanel #layerResizeHandle{display:none!important}
+ #layersPanel .layer-list{max-height:none!important;min-height:150px}
+ #layersPanel .layer{min-height:49px}
+ #filePanel{padding:17px 14px calc(22px + env(safe-area-inset-bottom,0px))!important}
+ #filePanel h2{font-size:15px;margin-bottom:14px}
+ #filePanel .action-buttons{gap:8px}
+ #filePanel .action-buttons>*{min-height:46px;font-size:13px}
+ .phone-menu-extras{display:block;margin-top:14px;padding-top:8px;border-top:1px solid #4b4056}
+ .phone-menu-label{font-size:11px;font-weight:700;color:#c7b5db;margin:12px 0 7px}
+ .phone-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .phone-menu-grid button{min-height:44px!important;background:#383140!important}
+ .phone-menu-grid button.active{background:#564469!important;border-color:#c7a5ee!important;color:#f2e8ff!important}
+
+ #overviewPanel{padding:15px 15px calc(18px + env(safe-area-inset-bottom,0px))!important}
+ #overviewPanel .overview-stage{height:min(32dvh,235px)!important}
+ #replaceModeIndicator{position:fixed!important;top:calc(var(--phone-top) + 53px)!important;left:10px!important;right:auto!important;bottom:auto!important;transform:none!important;z-index:39!important;width:min(210px,calc(100vw - 20px))!important;max-width:none!important}
+ #quickShapesMenu{z-index:76!important}
+ .toast{z-index:85!important;max-width:calc(100vw - 30px)!important}
+}
+@media (max-width:350px){.phone-brand{font-size:15px}.phone-version{display:none}.phone-head-actions button{width:35px;min-width:35px}.phone-main-tools{gap:3px}.phone-dock{padding-left:6px;padding-right:6px}.phone-zoom button{min-width:31px;width:31px}#phoneLayerStatus{min-width:79px;max-width:34%}}
+@media (pointer:coarse) and (min-width:721px) and (max-width:950px) and (max-height:500px){
+ body{--phone-bottom:calc(128px + env(safe-area-inset-bottom,0px))}
+ .phone-dock{gap:2px}.phone-palette-heading{display:none}.phone-main-tools{height:42px}.phone-main-tools button{min-height:42px;flex-direction:row;gap:3px}.phone-main-tools button svg{width:18px;height:18px}
+ .phone-bottom-tabs{padding-top:1px}.phone-bottom-tabs button{flex-direction:row;gap:4px;min-height:36px}
+ #mobilePalette{flex-basis:33px!important;height:33px!important;min-height:33px!important}#mobilePalette .swatch{height:30px!important;min-height:30px!important;width:30px!important;min-width:30px!important;flex-basis:30px!important}
+}
+
+/* v1.40: restrained charcoal + lavender UI improvements */
+#drawingSettings .palette,.drawing-settings .palette{grid-template-columns:repeat(8,minmax(0,1fr))!important;gap:5px!important}
+#drawingSettings .palette .swatch{width:100%!important;min-width:0!important;min-height:0!important;aspect-ratio:1!important;border-radius:5px!important}
+#drawingSettings .palette .swatch span{inset:2px!important}
+#transformPanel{display:none;position:fixed!important;z-index:57;top:115px;left:146px;width:min(370px,calc(100vw - 160px));max-height:calc(100dvh - 185px);overflow:auto;background:#28242f;border:1px solid #65596d;border-radius:12px;box-shadow:0 18px 50px #0008;color:#ede8f4;scrollbar-width:thin}
+#transformPanel.is-open{display:block}
+#transformPanel .panel-top{position:sticky;top:0;z-index:4;background:#292531;border-bottom:1px solid #4c4255;padding:10px 13px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+#transformPanel .panel-top .panel-close{min-width:29px;min-height:29px}
+#transformPanel .section{padding:12px}
+#transformPanel .shape-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+#transformPanel .shape-controls label{font-size:11px}
+#transformPanel input,#transformPanel select{color:var(--text);min-width:0}
+#layersPanel .folder-row.folder-selected{outline:1px solid #ae90cc;background:#51435e!important}
+#layersPanel #folderDelete:disabled{opacity:.4;cursor:not-allowed}
+#layersPanel .layer-drop-slot{height:6px;flex:none;position:relative;cursor:copy;transition:height .09s,background .09s;border-radius:4px;touch-action:none}
+#layersPanel .layer-drop-slot:before{content:'';position:absolute;left:17px;right:14px;top:50%;border-top:1px dashed #786985;opacity:.55}
+#layersPanel.layer-dragging .layer-drop-slot{height:17px;background:#302938}
+#layersPanel.layer-dragging .layer-drop-slot:before{border-top:2px solid #bba1dc;opacity:.9}
+#layersPanel.layer-dragging .layer-drop-slot:after{content:'ここに移動';position:absolute;right:9px;top:0;font-size:9px;color:#cbb3e1}
+#layersPanel .layer-drop-slot.drop-inside{height:21px;background:#514060;outline:1px solid #c3a3e7}
+#layersPanel .layer-drop-slot.drop-inside:before{border-color:#f0dbff;opacity:1}
+#layersPanel .layer-root-slot.drop-inside{background:#514060;outline:1px solid #c3a3e7}
+#layersPanel .layer-root-slot.drop-inside:before{border-color:#f0dbff}
+#layersPanel .layer-drag-handle,#layersPanel .folder-drag-handle{touch-action:none}
+@media(max-width:950px){#transformPanel{top:72px;left:9px;max-height:calc(100dvh - 135px);width:min(370px,calc(100vw - 18px))}}
+@media (max-width:720px), (pointer:coarse) and (max-width:950px){
+ .phone-bottom-tabs{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:1px}
+ .phone-bottom-tabs button span{font-size:9px!important}
+ .phone-bottom-tabs button svg{width:18px;height:18px}
+ #transformPanel,#phoneSheetHost>#transformPanel{display:none!important;position:fixed!important;top:auto!important;bottom:0!important;left:0!important;right:0!important;z-index:75!important;width:100%!important;max-width:none!important;height:auto!important;max-height:min(78dvh,calc(100dvh - var(--phone-top) - 8px))!important;overflow-y:auto!important;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;border-radius:17px 17px 0 0!important;background:#28242f!important;box-shadow:0 -12px 42px #050407cc!important;pointer-events:auto!important}
+ #transformPanel.is-open,#phoneSheetHost>#transformPanel.is-open{display:block!important}
+ #transformPanel .panel-top{min-height:47px;padding:10px 15px!important;font-size:14px}
+ #transformPanel .section{padding:13px 16px}
+ #transformPanel button{min-height:42px}
+ #transformPanel input,#transformPanel select{font-size:16px}
+}
+
+.brand-image{display:block;width:32px;height:32px;object-fit:contain;flex:none;border-radius:9px}
+.phone-logo-image{display:block;width:26px;height:26px;object-fit:contain;flex:none;border-radius:7px}
 </style>
 </head>
 <body>
 <div class="app">
  <header class="head" aria-label="エディター操作">
    <div class="brand" aria-label="つぶいろ Pixel Art Editor">
-     <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-     <span class="brand-words"><strong>つぶいろ</strong><small>PIXEL ART WORKSPACE <span class="brand-version">/ 1.38</span></small></span>
+     <img class="brand-image" src="data:image/png;base64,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" alt="" aria-hidden="true">
+     <span class="brand-words"><strong>つぶいろ</strong><small>PIXEL ART WORKSPACE <span class="brand-version">/ 1.40</span></small></span>
    </div>
    <div class="quick-tools" id="quickTools" aria-label="よく使う描画ツール">
      <button type="button" data-quick-tool="pencil" class="active" aria-label="ペン (B)" title="ペン (B)"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 4.5-1 11-11a2.12 2.12 0 0 0-3-3l-11 11L4 20Z"/><path d="m14 7 3 3"/></svg></button>
@@ -1055,7 +1197,8 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
      <button id="undo" title="Ctrl+Z">↶</button><button id="redo" title="Ctrl+Y / Ctrl+Shift+Z">↷</button>
      <button id="exportPNG" class="primary" data-short="PNG" title="透過PNG画像を書き出す">PNG保存</button>
      <button id="toggleSource" class="panel-toggle" data-toggle-panel="source" data-short="元絵" aria-expanded="false" aria-controls="sourcePanel">元絵・生成</button>
-     <button id="toggleTools" class="panel-toggle" data-toggle-panel="tools" data-short="描画" aria-expanded="false" aria-controls="toolset">描画ツール</button>
+     <button id="toggleTools" class="panel-toggle" data-toggle-panel="tools" data-short="描画" aria-expanded="false" aria-controls="toolset">ツール</button>
+     <button id="toggleTransform" class="panel-toggle" data-toggle-panel="transform" data-short="変形" aria-expanded="false" aria-controls="transformPanel">描画変形オプション</button>
      <button id="toggleColors" class="panel-toggle" data-toggle-panel="colors" data-short="色" aria-expanded="false" aria-controls="drawingSettings">色・描画設定</button>
      <button id="toggleLayers" class="panel-toggle" data-toggle-panel="layers" data-short="レイヤー" aria-expanded="false" aria-controls="layersPanel">レイヤー</button>
      <button id="toggleOverview" class="panel-toggle" type="button" data-toggle-panel="overview" data-short="全体図" aria-expanded="false" aria-controls="overviewPanel" title="完成画像の全体プレビューを開閉">全体プレビュー</button>
@@ -1086,12 +1229,51 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
   <button type="button" data-tool="heart"><span aria-hidden="true">♡</span>ハート</button>
   <button type="button" data-tool="diamond"><span aria-hidden="true">◇</span>ダイヤ</button>
  </div>
+ <aside id="transformPanel" class="transform-panel" aria-label="描画変形オプション">
+   <div class="panel-top">描画変形オプション<button type="button" class="panel-close" id="transformClose" aria-label="描画変形オプションを閉じる">×</button></div>
+   <div class="section"><h2>05 / 描画変形オプション</h2>
+    <div class="shape-controls">
+     <label>ブラシ幅（マス）<input id="brushSize" type="number" min="1" max="16" value="1"></label>
+     <label>線の太さ（マス）<input id="strokeWidth" type="number" min="1" max="12" value="1"></label>
+     <label>図形の回転角度<input id="shapeRotation" type="number" min="-360" max="360" step="15" value="0"></label>
+     <label>図形の倍率（%）<input id="shapeScale" type="number" min="10" max="300" step="10" value="100"></label>
+    </div><label style="font-size:12px;display:block;margin-top:11px"><input id="shapeFilled" type="checkbox" checked> 図形を塗りつぶす（直線・十字以外）</label>
+
+    <div class="mirror-panel" role="group" aria-label="ミラー描画の設定">
+     <span class="mirror-caption">ミラー描画</span>
+     <button id="mirrorHorizontal" type="button" aria-pressed="false" title="左右ミラー：キャンバスの縦中央線を軸に左右対称に描画・編集します"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20" stroke-dasharray="2 2"/><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/><path d="M3 12h18"/></svg>左右ミラー</button>
+     <button id="mirrorVertical" type="button" aria-pressed="false" title="上下ミラー：キャンバスの横中央線を軸に上下対称に描画・編集します"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20" stroke-dasharray="2 2"/><path d="m6 9 6-6 6 6M6 15l6 6 6-6"/><path d="M12 3v18"/></svg>上下ミラー</button>
+    </div>
+    <details class="pixel-ops"><summary>輪郭線の自動生成</summary><div class="ops-inner">
+      <div class="ops-row"><label for="outlineSource">輪郭の対象</label><select id="outlineSource"><option value="visible">表示中の完成画像</option><option value="active">現在のレイヤー</option><option value="color">選択色（表示レイヤー内）</option></select></div>
+      <div class="ops-row"><label>輪郭色</label><div class="outline-picker-wrap"><button type="button" id="outlineColorTrigger" class="outline-color-trigger" aria-label="輪郭色パレットを開く" aria-expanded="false"><span id="outlineColorChip" class="outline-color-chip"></span><span id="outlineColorLabel">色を選択</span><span aria-hidden="true">▾</span></button><div id="outlineColorMenu" class="outline-color-menu" hidden role="group" aria-label="輪郭色を選ぶ"></div><select id="outlineColor" aria-label="輪郭線の色" hidden></select></div></div>
+      <div class="ops-row"><label for="outlineWidth">線幅</label><input id="outlineWidth" type="number" min="1" max="4" step="1" value="1" inputmode="numeric"><label for="outlineDiagonal">斜めも接続</label><input id="outlineDiagonal" type="checkbox" checked></div>
+      <label class="ops-note"><input id="outlineTransparentOnly" type="checkbox" checked> 完成画像の透明マスだけに輪郭を描く</label>
+      <label class="ops-note"><input id="outlineNewLayer" type="checkbox" checked> 新規レイヤーに生成</label>
+      <button id="outlineApply" type="button" class="ops-action primary">輪郭を生成</button>
+    </div></details>
+    <h3>範囲選択の変形</h3><div class="field"><label for="selectionRotation">回転角度（°）</label><div class="num"><button type="button" data-step="selectionRotation:-1">−</button><input id="selectionRotation" type="number" min="-360" max="360" step="1" value="0"><button type="button" data-step="selectionRotation:1">＋</button></div><button id="rotateSelectedAngle" type="button">回転適用</button></div><div class="buttons"><button id="rotateLeft">↶ 90°</button><button id="rotateRight">↷ 90°</button><button id="flipH">左右反転</button><button id="flipV">上下反転</button></div>
+    <div class="field" style="margin-top:9px"><label>選択範囲の倍率</label><input id="selectionScale" type="number" min="25" max="300" step="25" value="100" style="width:78px">%</div><div class="buttons"><button id="scaleSelection">拡縮適用</button><button id="deleteSelection">範囲を消去</button><button id="clearSelection">選択解除</button></div>
+    <div class="range-ops" role="group" aria-label="範囲選択のミラー設定">
+     <button id="selectionMirrorH" type="button" title="現在の選択範囲を左右対称側にも追加" aria-label="選択範囲を左右ミラー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v20" stroke-dasharray="2 2"/><rect x="2" y="7" width="6" height="10" stroke-dasharray="2 2"/><rect x="16" y="7" width="6" height="10" stroke-dasharray="2 2"/></svg>左右範囲</button>
+     <button id="selectionMirrorV" type="button" title="現在の選択範囲を上下対称側にも追加" aria-label="選択範囲を上下ミラー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12h20" stroke-dasharray="2 2"/><rect x="7" y="2" width="10" height="6" stroke-dasharray="2 2"/><rect x="7" y="16" width="10" height="6" stroke-dasharray="2 2"/></svg>上下範囲</button>
+    </div>
+    <div class="range-ops"><label><input type="checkbox" id="multiLayerRange" checked>複数選択レイヤーを範囲編集</label></div>
+    <div class="range-ops"><select id="selectionMoveTarget" aria-label="選択範囲の移動先レイヤー" title="選択範囲の移動先レイヤー"></select><button id="moveSelectionToLayer" type="button" title="選択範囲のピクセルを指定レイヤーへ移動（元レイヤーから切り取る）" aria-label="選択範囲を指定レイヤーへ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="11" height="9" rx="1" stroke-dasharray="2 2"/><path d="M6 16h10m-3-3 3 3-3 3"/><rect x="16" y="8" width="5" height="12" rx="1"/></svg></button></div>
+   </div>
+ </aside>
  <div id="filePanel" class="action-popover" aria-label="その他の編集・保存操作">
    <h2>編集・保存 <button type="button" data-close-panels class="panel-close" aria-label="メニューを閉じる">×</button></h2>
    <div class="action-buttons">
      <button id="copy" title="Ctrl+C">コピー</button><button id="cut" title="Ctrl+X">切り取り</button><button id="paste" title="Ctrl+V">貼り付け</button>
      <button class="file-like">プロジェクトを開く<input id="importProject" type="file" accept=".json,application/json"></button>
      <button id="saveProject">プロジェクト保存</button><button id="exportData">ゲーム用データ</button>
+   </div>
+   <div class="phone-menu-extras" aria-label="スマホ用の保存・表示設定">
+     <div class="phone-menu-label">書き出し・プレビュー</div>
+     <div class="phone-menu-grid"><button id="phoneExportPNG" type="button">PNG書き出し</button><button id="phoneOverview" type="button">全体プレビュー</button></div>
+     <div class="phone-menu-label">キャンバス表示</div>
+     <div class="phone-menu-grid"><button id="phoneGrid" type="button">グリッド</button><button id="phoneCenter" type="button">中央線</button><button id="phoneTransparency" type="button">透明マス検査</button><button id="phoneFitMenu" type="button">全体表示</button></div>
    </div>
    <p class="help">画面移動：余白をドラッグ／キャンバス上で中ボタンドラッグ・スペース＋ドラッグ。拡縮：マウスホイール。</p>
  </div>
@@ -1100,6 +1282,43 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
    <button type="button" data-mobile-tab="source">元絵</button>
    <button type="button" data-mobile-tab="layers">レイヤー</button>
   </nav>
+
+ <!-- Phone UI: a separate presentation over the same editing state and actions. -->
+ <header class="phone-head" aria-label="スマートフォン用エディター操作">
+   <div class="phone-logo"><img class="phone-logo-image" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="phone-brand">つぶいろ</span><span class="phone-version">v1.40</span></div>
+   <div class="phone-head-actions">
+     <button type="button" id="phoneUndo" aria-label="元に戻す" title="元に戻す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-2"/></svg></button>
+     <button type="button" id="phoneRedo" aria-label="やり直す" title="やり直す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h2"/></svg></button>
+     <button type="button" id="phoneSave" aria-label="プロジェクト保存" title="プロジェクトを保存"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 3h14l3 3v15H3V3z"/><path d="M7 3v7h10V3M7 21v-8h10v8"/></svg></button>
+     <button type="button" data-mobile-panel="files" aria-label="その他・書き出し" title="その他・書き出し"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button>
+   </div>
+ </header>
+ <div class="phone-canvas-controls" aria-label="キャンバス表示設定">
+   <button type="button" id="phoneLayerStatus" aria-label="レイヤー一覧を開く"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg><span id="phoneLayerName">レイヤー 1</span></button>
+   <div class="phone-zoom"><button type="button" id="phoneZoomOut" aria-label="縮小">−</button><span id="phoneZoomValue">100%</span><button type="button" id="phoneZoomIn" aria-label="拡大">＋</button><button type="button" id="phoneFit" aria-label="全体表示" title="キャンバスを全体表示"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></div>
+ </div>
+ <div class="phone-dock" aria-label="スマホ用の操作パネル">
+   <div class="phone-palette-heading"><span>カラーパレット</span><button id="phoneColorOptions" type="button" data-mobile-panel="colors">色の編集 <span aria-hidden="true">›</span></button></div>
+   <div class="mobile-palette" id="mobilePalette" aria-label="使用色の簡易パレット"></div>
+   <div class="phone-main-tools" role="group" aria-label="主要描画ツール">
+     <button type="button" data-phone-tool="pencil" aria-label="ペン"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 20 4.5-1 11-11a2.12 2.12 0 0 0-3-3l-11 11L4 20Z"/><path d="m14 7 3 3"/></svg><span>ペン</span></button>
+     <button type="button" data-phone-tool="eraser" aria-label="消しゴム"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 20h-7.5l-8.1-8.1a2 2 0 0 1 0-2.8l5.7-5.7a2 2 0 0 1 2.8 0l8.1 8.1a2 2 0 0 1 0 2.8l-5.7 5.7"/><path d="M7.7 15.3 15.3 7.7"/></svg><span>消し</span></button>
+     <button type="button" data-phone-tool="fill" aria-label="塗りつぶし"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 12 9-9 9 9-9 9Z" transform="rotate(-45 12 12)"/><path d="M5 15h12M19 16c-3 3-3 5 0 5s3-2 0-5Z"/></svg><span>塗り</span></button>
+     <button type="button" data-phone-tool="picker" aria-label="スポイト"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m13 5 6 6m-3-8 5 5M13 5 4 14l-1 6 6-1 10-10"/></svg><span>スポイト</span></button>
+     <button type="button" data-phone-tool="select" aria-label="範囲選択"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1" stroke-dasharray="3 3"/></svg><span>選択</span></button>
+     <button type="button" data-phone-tool="pan" aria-label="キャンバス移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v7c0 4-2.5 6-6.5 6H12c-2.2 0-3.6-.9-5-2.6l-3.5-4.3a1.8 1.8 0 0 1 2.7-2.3L8 16"/></svg><span>移動</span></button>
+   </div>
+   <nav class="phone-bottom-tabs" aria-label="スマホ用メニュー">
+     <button type="button" data-mobile-panel="source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 6-6 4 4 3-3 5 5"/></svg><span>元絵・生成</span></button>
+     <button type="button" data-mobile-panel="tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 3.5 7L23 12l-7.5 3L12 22l-3.5-7L1 12l7.5-3L12 2Z"/></svg><span>詳細ツール</span></button>
+     <button type="button" data-mobile-panel="colors"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2A10 10 0 1 0 22 12c0-2-1.5-3-3-3h-2c-2 0-3-2-2-4 1-1 0-3-3-3Z"/><circle cx="7.5" cy="10" r="1"/><circle cx="11" cy="6" r="1"/><circle cx="6.5" cy="15" r="1"/></svg><span>カラー</span></button>
+     <button type="button" data-mobile-panel="transform"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m8 15 7-7m-5 0h5v5"/></svg><span>変形</span></button>
+     <button type="button" data-mobile-panel="layers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg><span>レイヤー</span></button>
+     <button type="button" data-mobile-panel="files"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>その他</span></button>
+   </nav>
+ </div>
+ <div id="phoneSheetScrim" class="phone-sheet-scrim" aria-hidden="true"></div>
+ <div id="phoneSheetHost" class="phone-sheet-host" aria-label="スマホの設定パネル"></div>
  <main class="layout">
   <aside class="panel left" id="sourcePanel" aria-label="元絵とキャンバス設定">
    <div class="section"><h2>01 / 元絵</h2>
@@ -1136,7 +1355,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
    </div>
   </aside>
   <section class="panel center">
-   <div class="editor-tools" id="toolset" aria-label="描画ツール一覧"><div class="floating-title">描画ツール <button type="button" class="panel-close" data-close-panels aria-label="閉じる">×</button></div>
+   <div class="editor-tools" id="toolset" aria-label="ツール一覧"><div class="floating-title">ツール <button type="button" class="panel-close" data-close-panels aria-label="閉じる">×</button></div>
     <button class="tool-btn active" data-tool="pencil"><strong>✎ ペン</strong><small>B</small></button>
     <button class="tool-btn" data-tool="eraser"><strong>消しゴム</strong><small>E</small></button>
     <button class="tool-btn" data-tool="fill"><strong>塗りつぶし</strong><small>G</small></button>
@@ -1187,38 +1406,8 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
       
     </div></details>
    </div>
-   <div class="section"><h2>05 / 描画オプション</h2>
-    <div class="shape-controls">
-     <label>ブラシ幅（マス）<input id="brushSize" type="number" min="1" max="16" value="1"></label>
-     <label>線の太さ（マス）<input id="strokeWidth" type="number" min="1" max="12" value="1"></label>
-     <label>図形の回転角度<input id="shapeRotation" type="number" min="-360" max="360" step="15" value="0"></label>
-     <label>図形の倍率（%）<input id="shapeScale" type="number" min="10" max="300" step="10" value="100"></label>
-    </div><label style="font-size:12px;display:block;margin-top:11px"><input id="shapeFilled" type="checkbox" checked> 図形を塗りつぶす（直線・十字以外）</label>
 
-    <div class="mirror-panel" role="group" aria-label="ミラー描画の設定">
-     <span class="mirror-caption">ミラー描画</span>
-     <button id="mirrorHorizontal" type="button" aria-pressed="false" title="左右ミラー：キャンバスの縦中央線を軸に左右対称に描画・編集します"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20" stroke-dasharray="2 2"/><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/><path d="M3 12h18"/></svg>左右ミラー</button>
-     <button id="mirrorVertical" type="button" aria-pressed="false" title="上下ミラー：キャンバスの横中央線を軸に上下対称に描画・編集します"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20" stroke-dasharray="2 2"/><path d="m6 9 6-6 6 6M6 15l6 6 6-6"/><path d="M12 3v18"/></svg>上下ミラー</button>
-    </div>
-    <details class="pixel-ops"><summary>輪郭線の自動生成</summary><div class="ops-inner">
-      <div class="ops-row"><label for="outlineSource">輪郭の対象</label><select id="outlineSource"><option value="visible">表示中の完成画像</option><option value="active">現在のレイヤー</option><option value="color">選択色（表示レイヤー内）</option></select></div>
-      <div class="ops-row"><label>輪郭色</label><div class="outline-picker-wrap"><button type="button" id="outlineColorTrigger" class="outline-color-trigger" aria-label="輪郭色パレットを開く" aria-expanded="false"><span id="outlineColorChip" class="outline-color-chip"></span><span id="outlineColorLabel">色を選択</span><span aria-hidden="true">▾</span></button><div id="outlineColorMenu" class="outline-color-menu" hidden role="group" aria-label="輪郭色を選ぶ"></div><select id="outlineColor" aria-label="輪郭線の色" hidden></select></div></div>
-      <div class="ops-row"><label for="outlineWidth">線幅</label><input id="outlineWidth" type="number" min="1" max="4" step="1" value="1" inputmode="numeric"><label for="outlineDiagonal">斜めも接続</label><input id="outlineDiagonal" type="checkbox" checked></div>
-      <label class="ops-note"><input id="outlineTransparentOnly" type="checkbox" checked> 完成画像の透明マスだけに輪郭を描く</label>
-      <label class="ops-note"><input id="outlineNewLayer" type="checkbox" checked> 新規レイヤーに生成</label>
-      <button id="outlineApply" type="button" class="ops-action primary">輪郭を生成</button>
-    </div></details>
-    <h3>範囲選択の変形</h3><div class="field"><label for="selectionRotation">回転角度（°）</label><div class="num"><button type="button" data-step="selectionRotation:-1">−</button><input id="selectionRotation" type="number" min="-360" max="360" step="1" value="0"><button type="button" data-step="selectionRotation:1">＋</button></div><button id="rotateSelectedAngle" type="button">回転適用</button></div><div class="buttons"><button id="rotateLeft">↶ 90°</button><button id="rotateRight">↷ 90°</button><button id="flipH">左右反転</button><button id="flipV">上下反転</button></div>
-    <div class="field" style="margin-top:9px"><label>選択範囲の倍率</label><input id="selectionScale" type="number" min="25" max="300" step="25" value="100" style="width:78px">%</div><div class="buttons"><button id="scaleSelection">拡縮適用</button><button id="deleteSelection">範囲を消去</button><button id="clearSelection">選択解除</button></div>
-    <div class="range-ops" role="group" aria-label="範囲選択のミラー設定">
-     <button id="selectionMirrorH" type="button" title="現在の選択範囲を左右対称側にも追加" aria-label="選択範囲を左右ミラー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v20" stroke-dasharray="2 2"/><rect x="2" y="7" width="6" height="10" stroke-dasharray="2 2"/><rect x="16" y="7" width="6" height="10" stroke-dasharray="2 2"/></svg>左右範囲</button>
-     <button id="selectionMirrorV" type="button" title="現在の選択範囲を上下対称側にも追加" aria-label="選択範囲を上下ミラー"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12h20" stroke-dasharray="2 2"/><rect x="7" y="2" width="10" height="6" stroke-dasharray="2 2"/><rect x="7" y="16" width="10" height="6" stroke-dasharray="2 2"/></svg>上下範囲</button>
-    </div>
-    <div class="range-ops"><label><input type="checkbox" id="multiLayerRange" checked>複数選択レイヤーを範囲編集</label></div>
-    <div class="range-ops"><select id="selectionMoveTarget" aria-label="選択範囲の移動先レイヤー" title="選択範囲の移動先レイヤー"></select><button id="moveSelectionToLayer" type="button" title="選択範囲のピクセルを指定レイヤーへ移動（元レイヤーから切り取る）" aria-label="選択範囲を指定レイヤーへ移動"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="11" height="9" rx="1" stroke-dasharray="2 2"/><path d="M6 16h10m-3-3 3 3-3 3"/><rect x="16" y="8" width="5" height="12" rx="1"/></svg></button></div>
    </div>
-   </div>
-   <div class="mobile-palette" id="mobilePalette" aria-label="使用色の簡易パレット"></div>
    <div class="editor-area" id="editorArea"><div class="canvas-holder"><canvas id="art"></canvas></div></div>
    <div class="canvas-foot">
      <span id="sizeInfo">36 × 32 px</span><label>ズーム <input id="zoom" type="range" min="1" max="64" value="19" step="1"><span id="zoomValue">19x</span></label><button id="fitCanvas" type="button">全体表示</button>
@@ -1242,9 +1431,10 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
       <button type="button" id="layerMergeSelected" class="merge-icon-button primary" title="選択した複数レイヤーを統合（2枚以上）" aria-label="選択した複数レイヤーを統合" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="8" height="8" rx="1"/><path d="m4.4 7.5 1.6 1.8 3-3.5M14 5l7 3-7 3M14 13l7 3-7 3M4 16l4 4 5-5"/></svg></button>
     </div>
     <div class="folder-actions-compact" role="group" aria-label="フォルダ操作">
-      <span class="merge-caption">フォルダ</span>
+      <span class="merge-caption" id="folderSelectCount">フォルダ</span>
       <button id="folderAdd" type="button" class="merge-icon-button" title="新しいフォルダを作成（選択レイヤーは中に移動）" aria-label="フォルダ作成"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v11H3z"/><path d="M12 11v6m-3-3h6"/></svg></button>
       <button id="folderRemove" type="button" class="merge-icon-button" title="選択フォルダを解除して中のレイヤーをルートに戻す" aria-label="フォルダ解除"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h7l2 2h9v11H3z"/><path d="M8 14h8"/><path d="m13 11 3 3-3 3"/></svg></button>
+      <button id="folderDelete" type="button" class="merge-icon-button danger" title="選択フォルダと中のレイヤーを削除（複数可・Undo可）" aria-label="選択フォルダを削除"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6m4-6v6"/></svg></button>
       <button id="folderMerge" type="button" class="merge-icon-button primary" title="選択フォルダ内の表示中レイヤーを一枚に統合（非表示レイヤーは残す）" aria-label="フォルダ統合"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h7l2 2h9v12H3z"/><path d="M6 11h12M6 14h12M12 10v8m-3-3 3 3 3-3"/></svg></button>
     </div>
 
@@ -1311,6 +1501,7 @@ let state={w:36,h:32,palette:['#00000000','#202938','#f6d365','#ec789f','#ffffff
 let src={img:null,canvas:null,data:null,w:0,h:0,crop:{x:0,y:0,w:1,h:1},mode:'pick',drag:null,zoom:1,panX:0,panY:0};
 let drag=null,undoStack=[],undoAt=0,lastMessage='';
 let mergeSelection=new Set();
+let selectedFolderIds=new Set();
 let colorLockMode=false,layerLockMode=false;
 let mirrorHorizontal=false,mirrorVertical=false;
 let artHover=null; // cursor position overlay: shown at mirrored locations
@@ -1326,8 +1517,8 @@ function download(blob,filename){const a=document.createElement('a'),u=URL.creat
 function jsonBlob(obj){return new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})}
 function index(x,y){return y*state.w+x}
 function activeLayer(){return state.layers[state.activeLayer]}
-function snapshot(){return {w:state.w,h:state.h,palette:state.palette.slice(),layers:state.layers.map(l=>({...l,pixels:l.pixels.slice()})),activeLayer:state.activeLayer,color:state.color,paletteLocks:[...state.paletteLocks],selectedLayers:[...mergeSelection],folders:state.folders.map(f=>({...f})),nextFolderId,folderFocus:state.folderFocus,selection:cloneSelection(state.selection)}}
-function restore(s){rotationBaseline=null;state.folders=(s.folders||[]).map(f=>({...f}));nextFolderId=s.nextFolderId||1;state.folderFocus=s.folderFocus??null;mergeSelection=new Set(s.selectedLayers||[]);soloFolderId=null;soloLayerPreview=false;state.paletteLocks=new Set(s.paletteLocks||[]);state.w=s.w;state.h=s.h;state.palette=s.palette.slice();state.layers=s.layers.map(l=>({...l,pixels:new Uint16Array(l.pixels)}));state.activeLayer=clamp(s.activeLayer,0,state.layers.length-1);state.color=clamp(s.color,0,state.palette.length-1);state.selection=cloneSelection(s.selection);state.preview=null;syncDims();renderAll()}
+function snapshot(){return {w:state.w,h:state.h,palette:state.palette.slice(),layers:state.layers.map(l=>({...l,pixels:l.pixels.slice()})),activeLayer:state.activeLayer,color:state.color,paletteLocks:[...state.paletteLocks],selectedLayers:[...mergeSelection],folders:state.folders.map(f=>({...f})),nextFolderId,folderFocus:state.folderFocus,selectedFolders:[...selectedFolderIds],selection:cloneSelection(state.selection)}}
+function restore(s){rotationBaseline=null;state.folders=(s.folders||[]).map(f=>({...f}));nextFolderId=s.nextFolderId||1;state.folderFocus=s.folderFocus??null;selectedFolderIds=new Set((s.selectedFolders||[]).filter(id=>state.folders.some(f=>f.id===id)));mergeSelection=new Set(s.selectedLayers||[]);soloFolderId=null;soloLayerPreview=false;state.paletteLocks=new Set(s.paletteLocks||[]);state.w=s.w;state.h=s.h;state.palette=s.palette.slice();state.layers=s.layers.map(l=>({...l,pixels:new Uint16Array(l.pixels)}));state.activeLayer=clamp(s.activeLayer,0,state.layers.length-1);state.color=clamp(s.color,0,state.palette.length-1);state.selection=cloneSelection(s.selection);state.preview=null;syncDims();renderAll()}
 function resetHistory(){undoStack=[snapshot()];undoAt=0;updateUndo()}
 function commit(){if(!rotationCommit)rotationBaseline=null;undoStack=undoStack.slice(0,undoAt+1);undoStack.push(snapshot());if(undoStack.length>55)undoStack.shift();undoAt=undoStack.length-1;state.dirty=true;updateUndo()}
 function updateUndo(){$('undo').disabled=undoAt<1;$('redo').disabled=undoAt>=undoStack.length-1}
@@ -1593,10 +1784,13 @@ function folderById(id){return id==null?null:state.folders.find(f=>f.id===id)||n
 function activeFolder(){return folderById(state.folderFocus??activeLayer()?.folderId)}
 function selectedFolderDestination(indices){if(!indices.length)return null;const first=state.layers[indices[0]]?.folderId??null;return first!=null&&indices.every(i=>(state.layers[i]?.folderId??null)===first)?first:null}
 function refreshFolderControls(){
- const f=activeFolder();$('folderRemove').disabled=!f||!!f.locked;$('folderMerge').disabled=!f||!!f.locked||f.visible===false;
+ const f=activeFolder();$('folderRemove').disabled=!f||!!f.locked;$('folderDelete').disabled=!selectedFolderIds.size;$('folderMerge').disabled=!f||!!f.locked||f.visible===false;
 }
 function toggleFolderLock(f){if(!f)return;f.locked=!f.locked;commit();renderAll();msg(`フォルダ「${f.name}」を${f.locked?'ロック':'ロック解除'}しました`)}
-function focusFolder(id){const f=folderById(id);if(!f)return;state.folderFocus=id;
+function focusFolder(id,additive=false){const f=folderById(id);if(!f)return;
+ if(additive){if(selectedFolderIds.has(id))selectedFolderIds.delete(id);else selectedFolderIds.add(id)}
+ else selectedFolderIds=new Set([id]);
+ state.folderFocus=id;
  mergeSelection=new Set(state.layers.map((l,i)=>l.folderId===id?i:-1).filter(i=>i>=0));
  if(mergeSelection.size)state.activeLayer=[...mergeSelection][0];
  if(soloFolderId!=null)soloFolderId=id;
@@ -1606,15 +1800,15 @@ const cursorSvg='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" str
 const eyeSvg='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.2 10-6.2S22 12 22 12s-3.6 6.2-10 6.2S2 12 2 12Z"/><circle cx="12" cy="12" r="2.7"/></svg>';
 const eyeOffSvg='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M10.6 5.9a11.5 11.5 0 0 1 1.4-.1c6.4 0 10 6.2 10 6.2a16 16 0 0 1-3.3 3.9M6.6 6.7C3.7 8.5 2 12 2 12s3.6 6.2 10 6.2c1.1 0 2.2-.2 3.2-.6"/><path d="M10 10a3 3 0 0 0 4 4"/></svg>';
 function folderRow(f,count){
- const row=document.createElement('div');row.className='folder-row'+(state.folderFocus===f.id?' folder-focused':'')+(f.locked?' folder-locked':'');row.dataset.folderId=String(f.id);
+ const row=document.createElement('div');row.className='folder-row'+(state.folderFocus===f.id?' folder-focused':'')+(selectedFolderIds.has(f.id)?' folder-selected':'')+(f.locked?' folder-locked':'');row.dataset.folderId=String(f.id);
  const grip=document.createElement('span');grip.className='folder-drag-handle';grip.textContent='⠿';grip.title='ドラッグしてフォルダを移動';grip.setAttribute('aria-label',f.name+'をドラッグして移動');installDragGrip(grip,{kind:'folder',id:f.id});row.append(grip);
  const folderChoice=document.createElement('button');folderChoice.type='button';folderChoice.className='folder-select-icon icon-toggle';folderChoice.innerHTML=cursorSvg;folderChoice.dataset.batchOp='select';folderChoice.dataset.folderKey=String(f.id);
  const members=state.layers.map((l,i)=>l.folderId===f.id?i:-1).filter(i=>i>=0);
- const allChosen=members.length>0&&members.every(i=>mergeSelection.has(i));folderChoice.classList.toggle('active',allChosen);
+ const allChosen=selectedFolderIds.has(f.id);folderChoice.classList.toggle('active',allChosen);
  folderChoice.title=allChosen?'フォルダ内の選択を解除':'フォルダ内のレイヤーをすべて選択';folderChoice.setAttribute('aria-label',folderChoice.title+': '+f.name);folderChoice.setAttribute('aria-pressed',String(allChosen));
- folderChoice.onclick=()=>{const on=!members.every(i=>mergeSelection.has(i));for(const i of members){if(on)mergeSelection.add(i);else mergeSelection.delete(i)}if(on&&members.length){state.activeLayer=members[0];state.folderFocus=f.id}renderLayers();if(soloLayerPreview)draw()};row.append(folderChoice);
+ folderChoice.onclick=()=>{const on=!selectedFolderIds.has(f.id);if(on)selectedFolderIds.add(f.id);else selectedFolderIds.delete(f.id);for(const i of members){if(on)mergeSelection.add(i);else mergeSelection.delete(i)}if(on){if(members.length)state.activeLayer=members[0];state.folderFocus=f.id}renderLayers();if(soloLayerPreview)draw()};row.append(folderChoice);
  const toggle=document.createElement('button');toggle.type='button';toggle.className='folder-toggle';toggle.textContent=f.collapsed?'▸':'▾';toggle.setAttribute('aria-label',f.name+'を'+(f.collapsed?'展開':'折りたたむ'));toggle.onclick=()=>{f.collapsed=!f.collapsed;renderLayers()};row.append(toggle);
- const title=document.createElement('span');title.className='folder-name';title.textContent='📁 '+f.name;title.title='クリックでフォルダ内のレイヤーを選択';title.onclick=()=>focusFolder(f.id);title.ondblclick=()=>startFolderRename(f,title);row.append(title);
+ const title=document.createElement('span');title.className='folder-name';title.textContent='📁 '+f.name;title.title='クリックでフォルダ内のレイヤーを選択';title.onclick=e=>focusFolder(f.id,e.ctrlKey||e.metaKey);title.ondblclick=()=>startFolderRename(f,title);row.append(title);
  const ct=document.createElement('small');ct.textContent=count+'枚';row.append(ct);
  const eye=document.createElement('button');eye.type='button';eye.className='folder-eye icon-toggle'+(f.visible===false?' is-hidden':'');eye.innerHTML=f.visible===false?eyeOffSvg:eyeSvg;eye.title=f.visible===false?'フォルダを表示':'フォルダを非表示';eye.setAttribute('aria-label',eye.title+': '+f.name);eye.setAttribute('aria-pressed',String(f.visible!==false));eye.dataset.batchOp='visibility';eye.dataset.folderKey=String(f.id);eye.onclick=()=>{f.visible=f.visible===false?true:false;commit();renderLayers();draw();msg(`フォルダ「${f.name}」を${f.visible?'表示':'非表示'}にしました`)};row.insertBefore(eye,toggle);
  const lock=document.createElement('button');lock.type='button';lock.className='folder-lock';lock.textContent=f.locked?'🔒':'🔓';lock.title=f.locked?'フォルダロック解除':'フォルダロック';lock.setAttribute('aria-label',lock.title+': '+f.name);lock.dataset.batchOp='lock';lock.dataset.folderKey=String(f.id);lock.onclick=()=>toggleFolderLock(f);row.append(lock);
@@ -1667,10 +1861,11 @@ function installDragGrip(grip,info){
 function resetRowDrag(){$('layersPanel').classList.remove('layer-dragging');document.querySelectorAll('.drop-before,.drop-after,.drop-inside,.drag-origin').forEach(el=>el.classList.remove('drop-before','drop-after','drop-inside','drag-origin'));rowDrag=null}
 function highlightDropTarget(x,y){
  document.querySelectorAll('.drop-before,.drop-after,.drop-inside').forEach(el=>el.classList.remove('drop-before','drop-after','drop-inside'));
- const found=document.elementFromPoint(x,y)?.closest('.layer[data-layer-index],.folder-row[data-folder-id],.layer-root-slot[data-root-insert]');
+ const found=document.elementFromPoint(x,y)?.closest('.layer-drop-slot[data-slot-insert],.layer[data-layer-index],.folder-row[data-folder-id],.layer-root-slot[data-root-insert]');
  if(!found||!$('layersPanel').contains(found)){rowDrag.target=null;return}
  const r=found.getBoundingClientRect();let placement='inside';
- if(found.classList.contains('layer'))placement=y<(r.top+r.bottom)/2?'before':'after';
+ if(found.classList.contains('layer-drop-slot'))placement='inside';
+ else if(found.classList.contains('layer'))placement=y<(r.top+r.bottom)/2?'before':'after';
  else if(found.classList.contains('folder-row')){
   const edge=(y-r.top)/Math.max(1,r.height);
   placement=rowDrag.info.kind==='folder'?(edge<.5?'before':'after'):(edge<.22?'before':edge>.78?'after':'inside');
@@ -1678,13 +1873,14 @@ function highlightDropTarget(x,y){
  found.classList.add('drop-'+placement);rowDrag.target=found;rowDrag.placement=placement;
 }
 function performRowDrop(info,targetEl,placement){
- const target=targetEl.dataset.rootInsert!=null?{kind:'root',insertAt:+targetEl.dataset.rootInsert}:targetEl.dataset.layerIndex!=null?{kind:'layer',layer:state.layers[+targetEl.dataset.layerIndex]}:{kind:'folder',folder:folderById(+targetEl.dataset.folderId)};
+ const target=targetEl.dataset.slotInsert!=null?{kind:'slot',insertAt:+targetEl.dataset.slotInsert,folderId:targetEl.dataset.slotFolder==='root'?null:+targetEl.dataset.slotFolder}:targetEl.dataset.rootInsert!=null?{kind:'root',insertAt:+targetEl.dataset.rootInsert}:targetEl.dataset.layerIndex!=null?{kind:'layer',layer:state.layers[+targetEl.dataset.layerIndex]}:{kind:'folder',folder:folderById(+targetEl.dataset.folderId)};
  if(info.kind==='folder')return moveFolderByDrag(info.id,target,placement);
  const sourceIndex=state.layers.indexOf(info.layer);if(sourceIndex<0)return;
  const selected=mergeSelection.has(sourceIndex)&&mergeSelection.size>1?[...mergeSelection].sort((a,b)=>a-b).map(i=>state.layers[i]).filter(Boolean):[info.layer];
  if(selected.some(isLayerLocked)){msg('選択中にロックされたレイヤーが含まれます');return}
  let destination=null;
- if(target.kind==='folder'&&placement==='inside')destination=target.folder?.id??null;
+ if(target.kind==='slot')destination=target.folderId;
+ else if(target.kind==='folder'&&placement==='inside')destination=target.folder?.id??null;
  else if(target.kind==='layer')destination=target.layer.folderId??null;
  if(destination!=null&&folderById(destination)?.locked){msg('ロック中のフォルダへ移動できません');return}
  if(target.kind==='layer'&&selected.includes(target.layer))return;
@@ -1696,7 +1892,7 @@ function performRowDrop(info,targetEl,placement){
   if(placement==='inside'){insert=members.length?remain.indexOf(members[members.length-1])+1:remain.length}
   else{destination=null;insert=members.length?(placement==='before'?remain.indexOf(members[0]):remain.indexOf(members[members.length-1])+1):remain.length}
  }
- if(target.kind==='root'){destination=null;insert=state.layers.slice(0,target.insertAt).filter(l=>!selectedSet.has(l)).length}
+ if(target.kind==='root'||target.kind==='slot'){if(target.kind==='root')destination=null;insert=state.layers.slice(0,target.insertAt).filter(l=>!selectedSet.has(l)).length}
  if(insert<0)insert=remain.length;
  selected.forEach(l=>l.folderId=destination);remain.splice(insert,0,...selected);state.layers=remain;
  state.activeLayer=remain.indexOf(info.layer);mergeSelection=new Set(selected.map(l=>remain.indexOf(l)));state.folderFocus=destination;
@@ -1719,7 +1915,7 @@ function moveFolderByDrag(id,target,placement){
   arr.splice(Math.max(0,pos+(placement==='after'?1:0)),0,f);state.folders=arr;
  }else if(target.kind==='layer'){
   insert=remain.indexOf(target.layer)+(placement==='after'?1:0);
- }else if(target.kind==='root')insert=state.layers.slice(0,target.insertAt).filter(l=>l.folderId!==id).length;
+ }else if(target.kind==='root'||target.kind==='slot')insert=state.layers.slice(0,target.insertAt).filter(l=>l.folderId!==id).length;
  remain.splice(Math.max(0,insert),0,...members);state.layers=remain;state.folderFocus=id;
  if(members.length){state.activeLayer=remain.indexOf(members[0]);mergeSelection=new Set(members.map(l=>remain.indexOf(l)))}
  commit();renderAll();msg(`フォルダ「${f.name}」を移動しました`)
@@ -1731,7 +1927,7 @@ function batchButtonTarget(e){return (e.target?.closest?.('[data-batch-op]')||do
 function batchButtonState(button){
  const op=button.dataset.batchOp,folder=button.dataset.folderKey!=null?folderById(+button.dataset.folderKey):null;
  const i=button.dataset.layerKey!=null?+button.dataset.layerKey:-1,layer=state.layers[i];
- if(folder){if(op==='select'){const members=state.layers.map((l,i)=>l.folderId===folder.id?i:-1).filter(i=>i>=0);return members.length&&members.every(j=>mergeSelection.has(j))}
+ if(folder){if(op==='select'){return selectedFolderIds.has(folder.id)}
   if(op==='visibility')return folder.visible!==false;if(op==='lock')return !!folder.locked;}
  if(layer){if(op==='select')return mergeSelection.has(i);if(op==='visibility')return !!layer.visible;if(op==='lock')return !!layer.locked;}
  return null;
@@ -1756,6 +1952,7 @@ function applyLayerButtonStroke(button){
   if(d.op==='select'){
    const members=state.layers.map((l,j)=>l.folderId===folder.id?j:-1).filter(j=>j>=0);
    for(const j of members){if(d.enable)mergeSelection.add(j);else mergeSelection.delete(j)}
+   if(d.enable)selectedFolderIds.add(folder.id);else selectedFolderIds.delete(folder.id);
    if(d.enable&&members.length){state.activeLayer=members[0];state.folderFocus=folder.id}
   }else if(d.op==='visibility')folder.visible=d.enable;
   else folder.locked=d.enable;
@@ -1802,8 +1999,13 @@ function attachLayerButtonSweep(){
 }
 attachLayerButtonSweep();
 function rootInsertSlot(insertAt){const el=document.createElement('div');el.className='layer-root-slot';el.dataset.rootInsert=String(insertAt);el.title='ここへドロップするとフォルダ外へ移動';el.setAttribute('aria-label','フォルダ外へ移動');return el}
+function layerInsertSlot(insertAt,folderId){
+ const el=document.createElement('div');el.className='layer-drop-slot';el.dataset.slotInsert=String(insertAt);
+ el.dataset.slotFolder=folderId==null?'root':String(folderId);
+ el.title='この線の位置にレイヤーを挿入';el.setAttribute('aria-label',el.title);return el;
+}
 function renderLayers(){
- const root=$('layers');root.replaceChildren();refreshFolderControls();
+ const root=$('layers');root.replaceChildren();selectedFolderIds=new Set([...selectedFolderIds].filter(id=>!!folderById(id)));refreshFolderControls();
  for(const i of [...mergeSelection])if(i<0||i>=state.layers.length)mergeSelection.delete(i);
  // Empty folders remain visible and can accept drag-and-drop.
  for(const f of state.folders)if(!state.layers.some(l=>l.folderId===f.id)){root.append(folderRow(f,0));root.append(rootInsertSlot(state.layers.length))}
@@ -1816,6 +2018,7 @@ function renderLayers(){
   }
   previousFolderId=folder?.id??null;
   if(folder?.collapsed)return;
+  root.append(layerInsertSlot(i,folder?.id??null));
   const locked=isLayerLocked(l);
   const r=document.createElement('div');r.dataset.layerIndex=String(i);r.className='layer'+(folder?' in-folder':'')+(i===state.activeLayer?' active':'')+(mergeSelection.has(i)?' merge-chosen':'')+(soloLayerPreview&&(soloFolderId!=null?l.folderId===soloFolderId:mergeSelection.size?mergeSelection.has(i):i===state.activeLayer)?' solo-target':'')+(locked?' locked':'');
   const grip=document.createElement('span');grip.className='layer-drag-handle';grip.textContent='⠿';grip.title='ドラッグしてレイヤーを並び替え・別フォルダへ移動';grip.setAttribute('aria-label',layerName(l)+'をドラッグして移動');installDragGrip(grip,{kind:'layer',layer:l});r.append(grip);
@@ -1830,7 +2033,8 @@ function renderLayers(){
   const rename=document.createElement('button');rename.className='layer-rename';rename.textContent='✎';rename.title=locked?'ロック中は名前変更できません':'レイヤー名を変更';rename.disabled=locked;rename.setAttribute('aria-label',`名前を変更: ${layerName(l)}`);rename.onclick=()=>startLayerRename(i,sp);r.append(rename);root.append(r);
  });
  if(previousFolderId!=null)root.append(rootInsertSlot(state.layers.length));
- $('mergeCount').textContent=`選択 ${mergeSelection.size}枚`;$('layerMergeSelected').disabled=mergeSelection.size<2;
+ else root.append(layerInsertSlot(state.layers.length,null));
+ $('mergeCount').textContent=`選択 ${mergeSelection.size}枚`; $('folderSelectCount').textContent=selectedFolderIds.size?`フォルダ ${selectedFolderIds.size}件選択`:'フォルダ';$('layerMergeSelected').disabled=mergeSelection.size<2;
  $('layerSolo').classList.toggle('active',soloLayerPreview&&soloFolderId==null);$('layerSolo').setAttribute('aria-pressed',String(soloLayerPreview&&soloFolderId==null));$('layerSolo').title=soloLayerPreview&&soloFolderId==null?'通常表示に戻す':'選択レイヤーのみ表示';$('layerSolo').setAttribute('aria-label',$('layerSolo').title);
  $('folderSolo').classList.toggle('active',soloLayerPreview&&soloFolderId!=null);$('folderSolo').setAttribute('aria-pressed',String(soloLayerPreview&&soloFolderId!=null));$('folderSolo').title=soloLayerPreview&&soloFolderId!=null?'フォルダ表示を終了':'選択フォルダのみ表示';$('folderSolo').setAttribute('aria-label',$('folderSolo').title);
  $('folderSolo').disabled=!activeFolder();
@@ -2102,9 +2306,9 @@ function setArtZoom(next,clientX,clientY){
 }
 function fitArt(){
  const r=editorArea.getBoundingClientRect();if(r.width<20||r.height<20)return;
- const topReserve=window.innerWidth<=720?126:window.innerWidth<=950?108:122,bottomReserve=window.innerWidth<=720?127:135;
+ const phone=phoneLayoutActive();const topReserve=phone?104:window.innerWidth<=950?108:122,bottomReserve=phone?Math.round(document.querySelector('.phone-dock')?.getBoundingClientRect().height||192)+23:135;
  const safeHeight=Math.max(80,r.height-topReserve-bottomReserve);
- const safeWidth=Math.max(80,r.width-(window.innerWidth<=720?38:110));
+ const safeWidth=Math.max(80,r.width-(phone?34:110));
  const z=clamp(Math.floor(Math.min(safeWidth/state.w,safeHeight/state.h)),1,safeZoomLimit());
  state.zoom=z;$('zoom').value=z;artPanX=0;artPanY=(topReserve-bottomReserve)/2;
  syncCanvasSize();updateArtPosition();draw();
@@ -3185,7 +3389,7 @@ function generateFromSource(){
    return {...l,pixels,autoColorLayer:false,colorIndex:undefined}
   });
   if(preserved.length+generatedLayers.length>80)throw Error('自動分類後のレイヤーが80枚を超えます。抽出色数を減らすか、自動フォルダ分類をOFFにしてください');
-  state.w=w;state.h=h;state.palette=palette;state.paletteLocks=lockIndex;state.folders=[...state.folders.filter(f=>f.locked||preserved.some(l=>l.folderId===f.id)),...grouping.folders];state.folderFocus=null;
+  state.w=w;state.h=h;state.palette=palette;state.paletteLocks=lockIndex;state.folders=[...state.folders.filter(f=>f.locked||preserved.some(l=>l.folderId===f.id)),...grouping.folders];state.folderFocus=null;selectedFolderIds.clear();
   soloLayerPreview=false;soloFolderId=null;state.layers=[...preserved,...generatedLayers];if(!state.layers.length)state.layers=[{name:'空のレイヤー',visible:true,opacity:1,pixels:new Uint16Array(w*h)}];
   state.activeLayer=0;mergeSelection=new Set([0]);state.color=lockIndex.size?[...lockIndex][0]:1;state.selection=null;state.preview=null;state.clipboard=null;
   syncDims();commit();renderAll();
@@ -3264,9 +3468,17 @@ function mergeFolder(){
 function sourceToDataUrl(){return src.canvas?src.canvas.toDataURL('image/png'):null}
 function gameRows(){const d=imageDataComposite().data,hexes=['#00000000'],indices=new Uint16Array(state.w*state.h),keys=new Map([['#00000000',0]]);for(let i=0;i<indices.length;i++){const k=i*4,a=d[k+3],c=a===0?'#00000000':'#'+[d[k],d[k+1],d[k+2]].map(v=>v.toString(16).padStart(2,'0')).join('')+(a<255?d[k+3].toString(16).padStart(2,'0'):'');if(!keys.has(c)){keys.set(c,hexes.length);hexes.push(c)}indices[i]=keys.get(c)}return {palette:hexes,rows:Array.from({length:state.h},(_,y)=>Array.from(indices.subarray(y*state.w,(y+1)*state.w)))}}
 function gameData(){const d=gameRows(),symbols='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!#$%&*+=?';const pixelArt=d.palette.length<=symbols.length+1?d.rows.map(row=>row.map(i=>i===0?'.':symbols[i-1]).join('')):null;const colors={};for(let i=1;i<d.palette.length&&i<=symbols.length;i++)colors[symbols[i-1]]=d.palette[i];return{format:'dotgame-pixelmap-v1',width:state.w,height:state.h,transparentIndex:0,palette:d.palette,rows:d.rows,gameCompatibility:{C:colors,PIXEL_ART:pixelArt,notes:'PIXEL_ART is an array of text rows; . means transparent. For more than 74 colors, use numeric rows. Flattened RGBA color alpha may need renderer support.'}}}
-function savePNG(){const d=imageDataComposite();const c=document.createElement('canvas');c.width=state.w;c.height=state.h;c.getContext('2d').putImageData(d,0,0);c.toBlob(b=>{if(b){download(b,`dot_${state.w}x${state.h}.png`);msg(`原寸PNG (${state.w} × ${state.h} px) を書き出しました`)}else msg('PNG生成に失敗しました')},'image/png')}
-function saveData(){download(jsonBlob(gameData()),`dot_game_${state.w}x${state.h}.json`);msg('ゲーム用配列JSONを書き出しました')}
-function saveProject(){const obj={format:'dotstudio-project-v1',width:state.w,height:state.h,palette:state.palette,paletteLocks:[...state.paletteLocks],selectedLayers:[...mergeSelection],folders:state.folders.map(f=>({...f})),nextFolderId,folderFocus:state.folderFocus,layers:state.layers.map(l=>({...l,pixels:Array.from(l.pixels)})),activeLayer:state.activeLayer,color:state.color,centerLines:state.centerLines,multiLayerRange:$('multiLayerRange').checked,mirrorHorizontal,mirrorVertical,source:sourceToDataUrl(),crop:src.img?src.crop:null,sourceZoom:src.zoom,sourcePan:{x:src.panX,y:src.panY},registeredColors:registeredColors.map(c=>({...c})),generationOptions:{sampleMode:$('sampleMode').value,edgeKeep:num('edgeKeep',95),shapeWeight:num('shapeWeight',15),autoGroupParts:$('autoGroupParts').checked,cellSampling:$('cellSampling').value,suppressBlend:$('suppressBlend').checked,centerPriority:$('centerPriority').checked,focusColors:$('focusColors').checked,whiteAlpha:$('whiteAlpha').checked,colorCount:num('colorCount',30)}};download(jsonBlob(obj),'tsubuiro_project.json');state.dirty=false;msg('レイヤーと元絵を含むプロジェクトを保存しました')}
+let filenameLastStamp='',filenameSerial=0;
+function uniqueSaveStamp(){
+ const d=new Date(),p=(v,n=2)=>String(v).padStart(n,'0');
+ const t=`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}_${p(d.getMilliseconds(),3)}`;
+ if(t===filenameLastStamp)filenameSerial++;else{filenameLastStamp=t;filenameSerial=0}
+ return t+'_'+p(filenameSerial,2);
+}
+function sizeSaveTag(){return String(state.w).padStart(2,'0')+'x'+String(state.h).padStart(2,'0')}
+function savePNG(){const d=imageDataComposite();const c=document.createElement('canvas');c.width=state.w;c.height=state.h;c.getContext('2d').putImageData(d,0,0);c.toBlob(b=>{if(b){download(b,`dot_${sizeSaveTag()}_${uniqueSaveStamp()}.png`);msg(`原寸PNG (${state.w} × ${state.h} px) を書き出しました`)}else msg('PNG生成に失敗しました')},'image/png')}
+function saveData(){download(jsonBlob(gameData()),`dot_game_${sizeSaveTag()}_${uniqueSaveStamp()}.json`);msg('ゲーム用配列JSONを書き出しました')}
+function saveProject(){const obj={format:'dotstudio-project-v1',width:state.w,height:state.h,palette:state.palette,paletteLocks:[...state.paletteLocks],selectedLayers:[...mergeSelection],folders:state.folders.map(f=>({...f})),nextFolderId,folderFocus:state.folderFocus,layers:state.layers.map(l=>({...l,pixels:Array.from(l.pixels)})),activeLayer:state.activeLayer,color:state.color,centerLines:state.centerLines,multiLayerRange:$('multiLayerRange').checked,mirrorHorizontal,mirrorVertical,source:sourceToDataUrl(),crop:src.img?src.crop:null,sourceZoom:src.zoom,sourcePan:{x:src.panX,y:src.panY},registeredColors:registeredColors.map(c=>({...c})),generationOptions:{sampleMode:$('sampleMode').value,edgeKeep:num('edgeKeep',95),shapeWeight:num('shapeWeight',15),autoGroupParts:$('autoGroupParts').checked,cellSampling:$('cellSampling').value,suppressBlend:$('suppressBlend').checked,centerPriority:$('centerPriority').checked,focusColors:$('focusColors').checked,whiteAlpha:$('whiteAlpha').checked,colorCount:num('colorCount',30)}};download(jsonBlob(obj),`tsubuiro_project_${uniqueSaveStamp()}.json`);state.dirty=false;msg('レイヤーと元絵を含むプロジェクトを保存しました')}
 async function loadProject(file){if(!file)return;
  if(file.size>64*1024*1024)throw Error('プロジェクトが大きすぎます（64MB以内）');
  const data=JSON.parse(await file.text());if(data.format!=='dotstudio-project-v1'||!Array.isArray(data.layers))throw Error('つぶいろ用のプロジェクトJSONではありません');if(!Number.isInteger(data.width)||!Number.isInteger(data.height)||data.width<1||data.width>128||data.height<1||data.height>128)throw Error('キャンバスサイズが不正です');
@@ -3287,7 +3499,7 @@ async function loadProject(file){if(!file)return;
   const srcPixels=verifiedSource.naturalWidth*verifiedSource.naturalHeight;
   if(srcPixels>(window.matchMedia?.('(pointer:coarse)').matches?16000000:30000000))throw Error('保存データの元絵が大きすぎます');
  }
- state.w=w;state.h=h;state.palette=data.palette;state.folders=(Array.isArray(data.folders)?data.folders:[]).filter(f=>Number.isInteger(f?.id)&&f.id>0&&typeof f.name==='string').slice(0,50).filter((f,i,a)=>a.findIndex(x=>x.id===f.id)===i).map(f=>({id:f.id,name:f.name.slice(0,80),collapsed:!!f.collapsed,locked:!!f.locked,visible:f.visible!==false}));nextFolderId=Math.max(1,...state.folders.map(f=>f.id+1),Number(data.nextFolderId)||1);state.folderFocus=state.folders.some(f=>f.id===data.folderFocus)?data.folderFocus:null;state.paletteLocks=new Set((data.paletteLocks||[]).filter(i=>Number.isInteger(i)&&i>0&&i<state.palette.length));mergeSelection=new Set((data.selectedLayers||[]).filter(i=>Number.isInteger(i)&&i>=0&&i<data.layers.length));soloLayerPreview=false;soloFolderId=null;state.layers=data.layers.map(l=>({name:String(l.name||'レイヤー').slice(0,80),visible:l.visible!==false,opacity:l.opacity===undefined?1:Number(l.opacity),locked:!!l.locked,autoColorLayer:!!l.autoColorLayer&&Number.isInteger(l.colorIndex)&&l.colorIndex>0&&l.colorIndex<data.palette.length,colorIndex:Number.isInteger(l.colorIndex)?l.colorIndex:undefined,folderId:state.folders.some(f=>f.id===l.folderId)?l.folderId:null,pixels:new Uint16Array(l.pixels.map(v=>clamp(v|0,0,data.palette.length-1)))}));state.activeLayer=clamp(data.activeLayer|0,0,state.layers.length-1);state.color=clamp(data.color|0,0,state.palette.length-1);state.centerLines=!!data.centerLines;$('showCenter').checked=state.centerLines;$('multiLayerRange').checked=data.multiLayerRange!==false;mirrorHorizontal=!!data.mirrorHorizontal;mirrorVertical=!!data.mirrorVertical;refreshMirrorButtons();state.selection=null;state.clipboard=null;state.preview=null;src.img=null;src.canvas=null;src.data=null;src.w=0;src.h=0;src.crop={x:0,y:0,w:1,h:1};src.zoom=clamp(Number(data.sourceZoom)||1,1,16);src.panX=Number(data.sourcePan?.x)||0;src.panY=Number(data.sourcePan?.y)||0;src.drag=null;setSourceMode('pick');$('sourceInfo').textContent='元絵は含まれていません';if(typeof data.source==='string'&&data.source.startsWith('data:image/')){const im=verifiedSource;const can=document.createElement('canvas');can.width=im.naturalWidth;can.height=im.naturalHeight;const cx=can.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0);src={...src,img:im,canvas:can,data:cx.getImageData(0,0,can.width,can.height).data,w:can.width,h:can.height,crop:data.crop||{x:0,y:0,w:can.width,h:can.height}};$('sourceInfo').textContent=`プロジェクトの元絵 · ${can.width} × ${can.height} px`;syncCrop()}else drawSource();if(projectRegistered){registeredColors=projectRegistered;registeredIndex=0;persistRegistered()}const opts=data.generationOptions||{};
+ selectedFolderIds.clear();state.w=w;state.h=h;state.palette=data.palette;state.folders=(Array.isArray(data.folders)?data.folders:[]).filter(f=>Number.isInteger(f?.id)&&f.id>0&&typeof f.name==='string').slice(0,50).filter((f,i,a)=>a.findIndex(x=>x.id===f.id)===i).map(f=>({id:f.id,name:f.name.slice(0,80),collapsed:!!f.collapsed,locked:!!f.locked,visible:f.visible!==false}));nextFolderId=Math.max(1,...state.folders.map(f=>f.id+1),Number(data.nextFolderId)||1);state.folderFocus=state.folders.some(f=>f.id===data.folderFocus)?data.folderFocus:null;state.paletteLocks=new Set((data.paletteLocks||[]).filter(i=>Number.isInteger(i)&&i>0&&i<state.palette.length));mergeSelection=new Set((data.selectedLayers||[]).filter(i=>Number.isInteger(i)&&i>=0&&i<data.layers.length));soloLayerPreview=false;soloFolderId=null;state.layers=data.layers.map(l=>({name:String(l.name||'レイヤー').slice(0,80),visible:l.visible!==false,opacity:l.opacity===undefined?1:Number(l.opacity),locked:!!l.locked,autoColorLayer:!!l.autoColorLayer&&Number.isInteger(l.colorIndex)&&l.colorIndex>0&&l.colorIndex<data.palette.length,colorIndex:Number.isInteger(l.colorIndex)?l.colorIndex:undefined,folderId:state.folders.some(f=>f.id===l.folderId)?l.folderId:null,pixels:new Uint16Array(l.pixels.map(v=>clamp(v|0,0,data.palette.length-1)))}));state.activeLayer=clamp(data.activeLayer|0,0,state.layers.length-1);state.color=clamp(data.color|0,0,state.palette.length-1);state.centerLines=!!data.centerLines;$('showCenter').checked=state.centerLines;$('multiLayerRange').checked=data.multiLayerRange!==false;mirrorHorizontal=!!data.mirrorHorizontal;mirrorVertical=!!data.mirrorVertical;refreshMirrorButtons();state.selection=null;state.clipboard=null;state.preview=null;src.img=null;src.canvas=null;src.data=null;src.w=0;src.h=0;src.crop={x:0,y:0,w:1,h:1};src.zoom=clamp(Number(data.sourceZoom)||1,1,16);src.panX=Number(data.sourcePan?.x)||0;src.panY=Number(data.sourcePan?.y)||0;src.drag=null;setSourceMode('pick');$('sourceInfo').textContent='元絵は含まれていません';if(typeof data.source==='string'&&data.source.startsWith('data:image/')){const im=verifiedSource;const can=document.createElement('canvas');can.width=im.naturalWidth;can.height=im.naturalHeight;const cx=can.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0);src={...src,img:im,canvas:can,data:cx.getImageData(0,0,can.width,can.height).data,w:can.width,h:can.height,crop:data.crop||{x:0,y:0,w:can.width,h:can.height}};$('sourceInfo').textContent=`プロジェクトの元絵 · ${can.width} × ${can.height} px`;syncCrop()}else drawSource();if(projectRegistered){registeredColors=projectRegistered;registeredIndex=0;persistRegistered()}const opts=data.generationOptions||{};
 // The hidden generation preset is fixed at the v1.31-approved values even when older projects had custom options.
 $('sampleMode').value='precision';$('edgeKeep').value='95';$('edgeKeepValue').textContent='95';
 $('shapeWeight').value='15';$('shapeWeightValue').textContent='15';
@@ -3299,13 +3511,19 @@ if(Number.isFinite(Number(opts.colorCount)))$('colorCount').value=clamp(Number(o
 renderRegistered();syncDims();resetHistory();renderAll();state.dirty=false;msg('プロジェクトを開きました')}
 function keys(e){if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)||document.activeElement?.isContentEditable)return;const ctrl=e.ctrlKey||e.metaKey,k=e.key.toLowerCase();if(ctrl){const table={z:e.shiftKey?redo:undo,y:redo,c:copySelection,x:cutSelection,v:pasteSelection};if(table[k]){e.preventDefault();table[k]()}return}const table={b:'pencil',e:'eraser',g:'fill',i:'picker',m:'select',v:'move',h:'pan',w:'colorselect'};if(table[k]){e.preventDefault();setTool(table[k])}if((k==='delete'||k==='backspace')&&state.selection){e.preventDefault();deleteSelection()}}
 // Collapsible floating panels keep the canvas usable across the entire viewport.
-const floatingPanels={tools:$('toolset'),colors:$('drawingSettings'),source:$('sourcePanel'),layers:$('layersPanel'),overview:$('overviewPanel'),files:$('filePanel')};
+const floatingPanels={tools:$('toolset'),transform:$('transformPanel'),colors:$('drawingSettings'),source:$('sourcePanel'),layers:$('layersPanel'),overview:$('overviewPanel'),files:$('filePanel')};
 let panelOrder=45;
-function closePanel(which){const target=floatingPanels[which];if(!target)return;target.classList.remove('is-open');const b=document.querySelector(`[data-toggle-panel="${which}"]`);if(b){b.classList.remove('active');b.setAttribute('aria-expanded','false')}document.body.classList.toggle('tools-panel-open',floatingPanels.tools.classList.contains('is-open'));document.body.classList.toggle('colors-panel-open',floatingPanels.colors.classList.contains('is-open'));document.body.classList.toggle('layers-panel-open',floatingPanels.layers.classList.contains('is-open'))}
+function phoneLayoutActive(){return window.matchMedia('(max-width:720px), (pointer:coarse) and (max-width:950px)').matches}
+// Panels are moved only on phones, then returned to their original homes for desktop.
+const phonePanelHomes=['sourcePanel','layersPanel','drawingSettings','toolset','transformPanel'].map(id=>{const el=$(id);return{el,parent:el.parentNode,next:el.nextSibling}});
+function relocatePhonePanels(){const host=$('phoneSheetHost');if(phoneLayoutActive()){for(const record of phonePanelHomes)if(record.el.parentNode!==host)host.append(record.el)}else{for(const record of phonePanelHomes)if(record.el.parentNode===host)record.parent.insertBefore(record.el,record.next?.parentNode===record.parent?record.next:null)}}
+function syncPhoneSheet(){const opened=Object.entries(floatingPanels).filter(([k,p])=>p.classList.contains('is-open')).map(([k])=>k);document.body.classList.toggle('phone-sheet-open',phoneLayoutActive()&&opened.length>0);document.querySelectorAll('[data-mobile-panel]').forEach(b=>{b.classList.toggle('active',opened.includes(b.dataset.mobilePanel));b.setAttribute('aria-expanded',String(opened.includes(b.dataset.mobilePanel)))})}
+function closePanel(which){const target=floatingPanels[which];if(!target)return;target.classList.remove('is-open');const b=document.querySelector(`[data-toggle-panel="${which}"]`);if(b){b.classList.remove('active');b.setAttribute('aria-expanded','false')}document.body.classList.toggle('tools-panel-open',floatingPanels.tools.classList.contains('is-open'));document.body.classList.toggle('colors-panel-open',floatingPanels.colors.classList.contains('is-open'));document.body.classList.toggle('layers-panel-open',floatingPanels.layers.classList.contains('is-open'));syncPhoneSheet()}
 function closePanels(){for(const which of Object.keys(floatingPanels))closePanel(which);closeQuickShapes()}
-function togglePanel(which){const target=floatingPanels[which];if(!target)return;const wasOpen=target.classList.contains('is-open');if(wasOpen){closePanel(which);return}target.classList.add('is-open');target.style.zIndex=++panelOrder;const b=document.querySelector(`[data-toggle-panel="${which}"]`);if(b){b.classList.add('active');b.setAttribute('aria-expanded','true')}document.body.classList.toggle('tools-panel-open',floatingPanels.tools.classList.contains('is-open'));document.body.classList.toggle('colors-panel-open',floatingPanels.colors.classList.contains('is-open'));document.body.classList.toggle('layers-panel-open',floatingPanels.layers.classList.contains('is-open'));if(which==='source')requestAnimationFrame(drawSource);if(which==='overview')requestAnimationFrame(()=>{updateOverview(imageDataComposite(state.layers,soloLayerPreview));updateSourceOverview()})}
+function togglePanel(which){const target=floatingPanels[which];if(!target)return;const wasOpen=target.classList.contains('is-open');if(wasOpen){closePanel(which);return}if(phoneLayoutActive())closePanels();target.classList.add('is-open');target.style.zIndex=++panelOrder;const b=document.querySelector(`[data-toggle-panel="${which}"]`);if(b){b.classList.add('active');b.setAttribute('aria-expanded','true')}document.body.classList.toggle('tools-panel-open',floatingPanels.tools.classList.contains('is-open'));document.body.classList.toggle('colors-panel-open',floatingPanels.colors.classList.contains('is-open'));document.body.classList.toggle('layers-panel-open',floatingPanels.layers.classList.contains('is-open'));if(which==='source')requestAnimationFrame(drawSource);if(which==='overview')requestAnimationFrame(()=>{updateOverview(imageDataComposite(state.layers,soloLayerPreview));updateSourceOverview()});syncPhoneSheet()}
 document.querySelectorAll('[data-toggle-panel]').forEach(b=>b.onclick=()=>togglePanel(b.dataset.togglePanel));
 $('overviewClose').onclick=()=>closePanel('overview');
+$('transformClose').onclick=()=>closePanel('transform');
 $('overviewSourceDetails').addEventListener('toggle',()=>{if($('overviewSourceDetails').open)requestAnimationFrame(updateSourceOverview)});
 document.querySelectorAll('[data-close-panels]').forEach(b=>b.onclick=()=>closePanel('tools'));
 $('filePanel').querySelector('[data-close-panels]').onclick=()=>closePanel('files');
@@ -3466,7 +3684,14 @@ function selectLayersForPaletteColor(i){
  renderLayers();if(soloLayerPreview)draw();msg(`${state.palette[i]} を含む ${mergeSelection.size} レイヤーを選択しました`)
 }
 $('selectLayersByColor').onclick=()=>selectLayersForPaletteColor(state.color);
-$('paletteAdd').onclick=()=>{let n=state.palette.length,hex;do{hex='#'+((0x55aa66+n*0x8f31d1)&0xffffff).toString(16).padStart(6,'0');n++}while(state.palette.includes(hex)&&n<400);addColor(hex)};$('paletteRemove').onclick=()=>{
+$('paletteAdd').onclick=()=>{
+ const base=state.palette[state.color]||'#bca3df',c=rgb(base),p=state.palette.map(v=>v.toLowerCase());
+ const steps=[18,-18,32,-32,46,-46,64,-64,84,-84,110,-110];
+ let next=null;
+ for(const step of steps){const v={};for(const k of ['r','g','b'])v[k]=step>0?Math.round(c[k]+(255-c[k])*(step/255)):Math.round(c[k]*(1+step/255));const hex=colorHex(v);if(!p.includes(hex.toLowerCase())){next=hex;break}}
+ if(!next){msg('追加できる近似色がありません');return}
+ addColor(next);msg('選択色をもとに '+next+' を追加しました')
+};$('paletteRemove').onclick=()=>{
  if(state.paletteLocks.has(state.color)){msg('ロック中の色は削除できません');return}
  if(state.layers.some(l=>isLayerLocked(l)&&l.pixels.some(v=>v===state.color))){msg('ロックレイヤーで使用中の色は削除できません');return}
  if(!state.color){msg('先に削除したい色をパレットから選択してください');return}
@@ -3494,7 +3719,7 @@ $('folderAdd').onclick=()=>{
 };
 $('folderRemove').onclick=()=>{const f=activeFolder();if(!f){msg('フォルダを選択してください');return}if(f.locked||state.layers.some(l=>l.folderId===f.id&&isLayerLocked(l))){msg('ロック中のフォルダ／レイヤーは解除できません');return}
  for(const l of state.layers)if(l.folderId===f.id)l.folderId=null;
- state.folders=state.folders.filter(x=>x.id!==f.id);state.folderFocus=null;
+ state.folders=state.folders.filter(x=>x.id!==f.id);selectedFolderIds.delete(f.id);state.folderFocus=null;
  if(soloFolderId===f.id){soloFolderId=null;soloLayerPreview=false}
  commit();renderAll();msg('フォルダを解除しました（レイヤーは残っています）')};
 $('folderMerge').onclick=mergeFolder;
@@ -3503,19 +3728,37 @@ $('layerDuplicate').onclick=()=>{if(isLayerLocked(activeLayer())){msg('ロック
 $('layerUp').onclick=()=>{if(!ensureEditable('移動'))return;const i=state.activeLayer;if(i>0){if((state.layers[i-1].folderId??null)!==(state.layers[i].folderId??null)){msg('フォルダをまたぐ移動は「選択レイヤーを移動」を使ってください');return}mergeSelection.clear();[state.layers[i-1],state.layers[i]]=[state.layers[i],state.layers[i-1]];state.activeLayer--;commit();renderAll()}};
 $('layerDown').onclick=()=>{if(!ensureEditable('移動'))return;const i=state.activeLayer;if(i<state.layers.length-1){if((state.layers[i+1].folderId??null)!==(state.layers[i].folderId??null)){msg('フォルダをまたぐ移動は「選択レイヤーを移動」を使ってください');return}mergeSelection.clear();[state.layers[i+1],state.layers[i]]=[state.layers[i],state.layers[i+1]];state.activeLayer++;commit();renderAll()}};
 $('layerDelete').onclick=()=>{
- if(!ensureEditable('削除'))return;mergeSelection.clear();const removed=activeLayer(),name=layerName(removed);
- if(state.layers.length===1){
-  if(!removed.pixels.some(v=>v)){msg('最後のレイヤーはすでに空です');return}
-  state.layers=[{name:'レイヤー 1',visible:true,opacity:1,pixels:new Uint16Array(state.w*state.h)}];state.activeLayer=0;
- }else{
-  state.layers.splice(state.activeLayer,1);state.activeLayer=clamp(state.activeLayer,0,state.layers.length-1);
- }
- state.selection=null;state.preview=null;commit();renderAll();msg(`「${name}」を削除しました（Ctrl+Zで戻せます）`);
+ const indices=mergeSelection.size?[...mergeSelection].filter(i=>i>=0&&i<state.layers.length).sort((a,b)=>a-b):[state.activeLayer];
+ if(!indices.length)return;
+ if(indices.some(i=>isLayerLocked(state.layers[i]))){msg('ロック中のレイヤーが含まれるため削除できません');return}
+ if(!confirm(`選択した ${indices.length} 枚のレイヤーを削除しますか？\nCtrl+Zで元に戻せます。`))return;
+ const chosen=new Set(indices),last=state.layers[state.activeLayer],removed=indices.length;
+ state.layers=state.layers.filter((_,i)=>!chosen.has(i));
+ if(!state.layers.length)state.layers=[{name:'レイヤー 1',visible:true,opacity:1,pixels:new Uint16Array(state.w*state.h),folderId:null}];
+ state.activeLayer=Math.max(0,state.layers.indexOf(last));mergeSelection.clear();
+ state.folderFocus=state.layers[state.activeLayer]?.folderId??null;
+ state.selection=null;state.preview=null;soloLayerPreview=false;soloFolderId=null;
+ commit();renderAll();msg(`${removed}枚のレイヤーを削除しました（Undoで復元できます）`);
+};
+$('folderDelete').onclick=()=>{
+ const targets=[...selectedFolderIds].map(id=>folderById(id)).filter(Boolean);
+ if(!targets.length){msg('削除するフォルダを選択してください');return}
+ const ids=new Set(targets.map(f=>f.id));
+ const included=state.layers.filter(l=>ids.has(l.folderId));
+ if(targets.some(f=>f.locked)||included.some(isLayerLocked)){msg('ロック中のフォルダまたはレイヤーを含むため削除できません');return}
+ if(!confirm(`${targets.length}個のフォルダと、中にある${included.length}枚のレイヤーを削除しますか？\nフォルダ解除とは異なり、中身も削除されます。\nCtrl+Zで元に戻せます。`))return;
+ state.folders=state.folders.filter(f=>!ids.has(f.id));
+ state.layers=state.layers.filter(l=>!ids.has(l.folderId));
+ if(!state.layers.length)state.layers=[{name:'レイヤー 1',visible:true,opacity:1,pixels:new Uint16Array(state.w*state.h),folderId:null}];
+ state.activeLayer=clamp(state.activeLayer,0,state.layers.length-1);
+ state.folderFocus=null;selectedFolderIds.clear();mergeSelection.clear();
+ soloLayerPreview=false;soloFolderId=null;state.selection=null;state.preview=null;
+ commit();renderAll();msg(`${targets.length}個のフォルダと${included.length}枚のレイヤーを削除しました（Undoで復元できます）`);
 };
 $('layerMergeDown').onclick=mergeDown;$('layerMergeVisible').onclick=mergeVisible;
 $('layerMergeSelected').onclick=mergeSelected;
-$('mergeSelectAll').onclick=()=>{mergeSelection=new Set(state.layers.map((l,i)=>l.visible?i:-1).filter(i=>i>=0));renderLayers()};
-$('mergeClear').onclick=()=>{mergeSelection.clear();renderLayers()};
+$('mergeSelectAll').onclick=()=>{selectedFolderIds.clear();mergeSelection=new Set(state.layers.map((l,i)=>l.visible?i:-1).filter(i=>i>=0));renderLayers()};
+$('mergeClear').onclick=()=>{mergeSelection.clear();selectedFolderIds.clear();state.folderFocus=null;renderLayers()};
 $('layerSolo').onclick=()=>{const next=!(soloLayerPreview&&soloFolderId==null);soloLayerPreview=next;soloFolderId=null;renderLayers();draw();msg(soloLayerPreview?`選択した ${mergeSelection.size||1} レイヤーのみを表示しています（保存・書き出しへの影響なし）`:'元のレイヤー表示状態に戻しました')};
 $('folderSolo').onclick=()=>{const f=activeFolder();if(!f){msg('フォルダを選択してください');return}const same=soloLayerPreview&&soloFolderId===f.id;soloLayerPreview=!same;soloFolderId=same?null:f.id;renderLayers();draw();msg(same?'通常表示に戻しました':`「${f.name}」のみプレビュー中（PNGには影響しません）`)};
 $('layerOpacity').oninput=e=>{if(isLayerLocked(activeLayer())){msg('ロック中は不透明度を変更できません');return}$('opacityValue').textContent=e.target.value+'%';activeLayer().opacity=e.target.value/100;draw()};$('layerOpacity').onchange=()=>{if(!isLayerLocked(activeLayer()))commit()};
@@ -3587,6 +3830,43 @@ for(const type of ['pointerup','pointercancel','lostpointercapture'])layerResize
 window.addEventListener('resize',updateLayersHeight);updateLayersHeight();
 
 document.addEventListener('keydown',keys);window.addEventListener('resize',drawSource);window.addEventListener('resize',scheduleReplaceIndicatorPosition);if(window.ResizeObserver){new ResizeObserver(drawSource).observe(srcView);new ResizeObserver(scheduleReplaceIndicatorPosition).observe($('overviewPanel'))}new MutationObserver(scheduleReplaceIndicatorPosition).observe($('overviewPanel'),{attributes:true,attributeFilter:['class']});
+
+/* v1.40: phone controls reuse the original tool, history and panel functions. */
+function syncPhoneState(){
+ if(!phoneLayoutActive())return;
+ document.querySelectorAll('[data-phone-tool]').forEach(b=>{const active=b.dataset.phoneTool===state.tool;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+ const cur=state.layers[state.activeLayer];$('phoneLayerName').textContent=(cur?.name||'レイヤー')+(cur?.locked?' 🔒':'');
+ $('phoneZoomValue').textContent=state.zoom*100+'%';
+ $('phoneUndo').disabled=$('undo').disabled;$('phoneRedo').disabled=$('redo').disabled;
+ $('phoneGrid').classList.toggle('active',$('showGrid').checked);
+ $('phoneCenter').classList.toggle('active',$('showCenter').checked);
+ $('phoneTransparency').classList.toggle('active',transparentCheckActive);
+}
+document.querySelectorAll('[data-phone-tool]').forEach(b=>b.addEventListener('click',()=>{setTool(b.dataset.phoneTool);syncPhoneState()}));
+document.querySelectorAll('[data-mobile-panel]').forEach(b=>b.addEventListener('click',()=>togglePanel(b.dataset.mobilePanel)));
+$('phoneSheetScrim').addEventListener('click',closePanels);
+$('phoneUndo').addEventListener('click',()=>$('undo').click());
+$('phoneRedo').addEventListener('click',()=>$('redo').click());
+$('phoneSave').addEventListener('click',()=>$('saveProject').click());
+$('phoneZoomOut').addEventListener('click',()=>setArtZoom(state.zoom-1));
+$('phoneZoomIn').addEventListener('click',()=>setArtZoom(state.zoom+1));
+$('phoneFit').addEventListener('click',fitArt);
+$('phoneLayerStatus').addEventListener('click',()=>togglePanel('layers'));
+$('phoneExportPNG').addEventListener('click',()=>$('exportPNG').click());
+$('phoneOverview').addEventListener('click',()=>togglePanel('overview'));
+$('phoneFitMenu').addEventListener('click',()=>{closePanels();fitArt()});
+$('phoneGrid').addEventListener('click',()=>$('showGrid').click());
+$('phoneCenter').addEventListener('click',()=>$('showCenter').click());
+$('phoneTransparency').addEventListener('click',()=>$('checkTransparent').click());
+
+// Status only; no changes to editing data, rendering order, or undo history.
+const oldUpdateTool=updateTool;updateTool=function(){oldUpdateTool();syncPhoneState()};
+const oldRenderLayers=renderLayers;renderLayers=function(){oldRenderLayers();syncPhoneState()};
+const oldUpdateUndo=updateUndo;updateUndo=function(){oldUpdateUndo();syncPhoneState()};
+const oldDraw=draw;draw=function(){oldDraw();syncPhoneState()};
+window.addEventListener('resize',()=>{relocatePhonePanels();if(phoneLayoutActive()){closePanels();requestAnimationFrame(fitArt)}else{document.body.classList.remove('phone-sheet-open')}});
+
+relocatePhonePanels();
 syncDims();resetHistory();renderAll();drawSource();updateTool();refreshMirrorButtons();closePanels();requestAnimationFrame(fitArt);
 </script>
 <script>
