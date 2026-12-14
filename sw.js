@@ -1,5 +1,5 @@
-// つぶいろ v1.43 offline cache. Cache contains only application shell assets.
-const CACHE_NAME = 'tsubuiro-v143-offline-1';
+// つぶいろ v1.45 offline cache. Cache contains only application shell assets.
+const CACHE_NAME = 'tsubuiro-v145-offline-1';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('tsubuiro-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
