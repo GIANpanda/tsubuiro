@@ -14,7 +14,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#26232d">
-<title>つぶいろ | Pixel Art Editor — v1.40</title>
+<title>つぶいろ | Pixel Art Editor — v1.43</title>
 <style>
 :root{color-scheme:dark;--bg:#101317;--panel:#1b2027;--panel2:#242b35;--line:#343d49;--text:#e8edf4;--muted:#9ba8b8;--accent:#80b7ff;--accent2:#273c55;--danger:#f08a8a}
 *{box-sizing:border-box}html,body{min-height:100%;margin:0;font-family:system-ui,-apple-system,"Yu Gothic UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;background:var(--bg);color:var(--text)}button,input,select{font:inherit}button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:7px;padding:7px 10px;cursor:pointer;min-height:33px}button:hover{border-color:#72879b}button:disabled{cursor:not-allowed;opacity:.45}button.active{border-color:var(--accent);background:var(--accent2);color:#cce3ff}button.primary{background:#3979bc;border-color:#4f8dcc;color:#fff;font-weight:700}button.danger{color:#f0a4a4}input,select{background:#10151c;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-height:33px}input[type=checkbox],input[type=range]{min-height:0;accent-color:var(--accent)}input[type=color]{padding:2px;height:34px;width:52px;cursor:pointer}.app{display:flex;flex-direction:column;min-height:100vh}.head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:11px 17px;background:#181d23;border-bottom:1px solid var(--line)}.brand{font-size:17px;font-weight:800;letter-spacing:.07em}.brand small{color:var(--muted);font-size:11px;font-weight:500;letter-spacing:0;margin-left:10px}.head-actions,.buttons{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.layout{display:grid;grid-template-columns:290px minmax(400px,1fr) 270px;gap:10px;padding:10px;flex:1;min-height:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;min-width:0;overflow:hidden}.section{padding:12px;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}h2{font-size:13px;margin:0 0 12px;font-weight:750;letter-spacing:.03em}h3{font-size:12px;margin:12px 0 7px;color:#bac6d5}p.help,.hint{font-size:11px;color:var(--muted);line-height:1.65;margin:7px 0}.field{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:8px;font-size:12px}.field label{flex:0 0 auto}.field input[type=number]{width:80px}.field select{max-width:165px}.num{display:flex;gap:3px}.num button{padding:4px 9px;min-width:27px}.num input{width:59px!important;text-align:center;font-variant-numeric:tabular-nums}.source-wrap{background:#111820;border:1px solid var(--line);border-radius:7px;overflow:hidden;position:relative;min-height:150px}.source-wrap canvas{width:100%;height:225px;display:block;touch-action:none;cursor:crosshair}.source-zoom{display:flex;align-items:center;gap:5px;margin-top:8px}.source-zoom input[type=range]{min-width:35px;width:100%;flex:1}.source-zoom button{padding:4px 7px;min-width:31px}.source-zoom span{font-size:11px;min-width:40px;text-align:right;color:#b7cce2;font-variant-numeric:tabular-nums}.source-info{font-size:10px;color:var(--muted);margin-top:6px;min-height:14px}.crop-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.crop-grid label{font-size:11px;color:var(--muted)}.crop-grid input{width:100%;font-size:12px}.center{display:flex;flex-direction:column;min-height:560px}.editor-tools{display:flex;flex-wrap:wrap;gap:5px;padding:10px;border-bottom:1px solid var(--line)}.tool-btn{padding:6px 9px;min-width:60px;font-size:12px}.tool-btn strong{display:block;font-size:12px}.tool-btn small{font-size:10px;color:var(--muted)}.editor-area{flex:1;min-height:400px;overflow:auto;display:flex;align-items:flex-start;justify-content:flex-start;padding:26px;background-color:#171b21;background-image:linear-gradient(45deg,#20262f 25%,transparent 25%),linear-gradient(-45deg,#20262f 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#20262f 75%),linear-gradient(-45deg,transparent 75%,#20262f 75%);background-size:26px 26px;background-position:0 0,0 13px,13px -13px,-13px 0;scrollbar-color:#4c5967 #181d24}.canvas-holder{margin:auto;flex:none;border:2px solid #9ab0c8;line-height:0;box-shadow:0 15px 45px #0008}.canvas-holder canvas{display:block;touch-action:none;cursor:crosshair;image-rendering:pixelated}.canvas-foot{padding:8px 11px;display:flex;gap:13px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}.canvas-foot label{display:flex;gap:4px;align-items:center}.canvas-foot input[type=range]{width:112px}.status{margin-left:auto}.palette{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.swatch{aspect-ratio:1;padding:0;border:2px solid #526070;border-radius:6px;position:relative;min-height:28px;background-color:transparent;background-image:linear-gradient(45deg,#73808c 25%,transparent 25%),linear-gradient(-45deg,#73808c 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#73808c 75%),linear-gradient(-45deg,transparent 75%,#73808c 75%);background-size:12px 12px;background-position:0 0,0 6px,6px -6px,-6px 0}.swatch span{position:absolute;inset:3px;border-radius:2px}.swatch.active{border-color:white;box-shadow:0 0 0 2px #69baff}.swatch.transparent:after{content:'／';font-size:21px;position:absolute;left:0;right:0;top:0;bottom:0;display:grid;place-items:center;color:#f4b0b0}.layer-list{display:flex;flex-direction:column;gap:5px;max-height:260px;overflow:auto}.layer{display:flex;align-items:center;gap:6px;background:#171c23;border:1px solid #36404b;border-radius:7px;padding:5px}.layer.active{border-color:var(--accent);background:#233144}.layer>button{padding:4px;min-width:28px;font-size:12px}.layer span{cursor:pointer;min-width:0;flex:1;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.layer input[type=checkbox]{width:15px}.layer-name{font-weight:600}.layer .layer-count{flex:0 0 auto;font-size:10px;color:var(--muted);white-space:nowrap}.shape-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shape-controls>label{font-size:11px;color:var(--muted);display:flex;flex-direction:column;gap:4px}.shape-controls input,.shape-controls select{width:100%}.full{width:100%}.msg{background:#172a38;color:#c6e1ff;border-left:3px solid #6ca9ed;border-radius:4px;padding:8px 10px;margin-top:10px;font-size:11px;line-height:1.45;min-height:35px}.hr{height:1px;background:var(--line);margin:11px 0}.file-like{position:relative;overflow:hidden}.file-like input{position:absolute;inset:0;opacity:0;cursor:pointer}.side-controls{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}.side-controls button{flex:1}.muted{color:var(--muted)}.kbd{font-family:monospace;background:#303947;padding:1px 4px;border-radius:3px}.footer{padding:7px 16px;font-size:11px;color:#8593a4;border-top:1px solid var(--line)}@media(max-width:1150px){.layout{grid-template-columns:245px minmax(300px,1fr) 225px}.palette{grid-template-columns:repeat(6,1fr)}}@media(max-width:850px){.layout{grid-template-columns:1fr}.center{order:0;min-height:500px}.left{order:1}.right{order:2}.source-wrap canvas{height:250px}.editor-area{min-height:340px}.head-actions button{font-size:12px}}
@@ -1032,7 +1032,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
 }
 @media(prefers-reduced-motion:reduce){button{transition:none!important}}
 
-/* v1.40: dedicated, touch-first mobile skin. All desktop behavior is unchanged. */
+/* v1.41: dedicated, touch-first mobile skin. All desktop behavior is unchanged. */
 .phone-head,.phone-canvas-controls,.phone-dock,.phone-sheet-scrim,.phone-sheet-host,.phone-menu-extras{display:none}
 @media (max-width:720px), (pointer:coarse) and (max-width:950px){
  html,body{width:100%;height:100%;min-height:100%;overflow:hidden;overscroll-behavior:none}
@@ -1132,7 +1132,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
  #mobilePalette{flex-basis:33px!important;height:33px!important;min-height:33px!important}#mobilePalette .swatch{height:30px!important;min-height:30px!important;width:30px!important;min-width:30px!important;flex-basis:30px!important}
 }
 
-/* v1.40: restrained charcoal + lavender UI improvements */
+/* v1.41: restrained charcoal + lavender UI improvements */
 #drawingSettings .palette,.drawing-settings .palette{grid-template-columns:repeat(8,minmax(0,1fr))!important;gap:5px!important}
 #drawingSettings .palette .swatch{width:100%!important;min-width:0!important;min-height:0!important;aspect-ratio:1!important;border-radius:5px!important}
 #drawingSettings .palette .swatch span{inset:2px!important}
@@ -1171,6 +1171,18 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
 
 .brand-image{display:block;width:32px;height:32px;object-fit:contain;flex:none;border-radius:9px}
 .phone-logo-image{display:block;width:26px;height:26px;object-fit:contain;flex:none;border-radius:7px}
+
+/* v1.41: exact brush footprint, separate non-interactive raster overlay. */
+#brushPreview{position:absolute;inset:0;pointer-events:none;z-index:2;image-rendering:pixelated;display:block;background:transparent}
+
+/* v1.43: original-image touch navigation controls (PC and iPhone) */
+#sourcePanel .source-four-buttons{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+#sourcePanel .source-four-buttons button:nth-child(-n+3){grid-column:span 2}
+#sourcePanel .source-four-buttons button:nth-child(n+4){grid-column:span 3}
+#sourcePanel .source-four-buttons button{font-size:clamp(10px,1.1vw,12px)!important;letter-spacing:0!important;min-height:34px!important;padding:5px 3px!important}
+#sourcePanel .source-touch-help{margin:7px 0 0;color:#bcb0c8;font-size:11px;line-height:1.5}
+@media(max-width:720px){#sourcePanel .source-four-buttons button{font-size:12px!important;min-height:44px!important}}
+
 </style>
 </head>
 <body>
@@ -1233,7 +1245,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
    <div class="panel-top">描画変形オプション<button type="button" class="panel-close" id="transformClose" aria-label="描画変形オプションを閉じる">×</button></div>
    <div class="section"><h2>05 / 描画変形オプション</h2>
     <div class="shape-controls">
-     <label>ブラシ幅（マス）<input id="brushSize" type="number" min="1" max="16" value="1"></label>
+     <label>ブラシ幅（マス）<input id="brushSize" type="number" min="1" step="1" inputmode="numeric" value="1" title="ブラシ幅。キャンバス内の全マスまで描画できます"></label>
      <label>線の太さ（マス）<input id="strokeWidth" type="number" min="1" max="12" value="1"></label>
      <label>図形の回転角度<input id="shapeRotation" type="number" min="-360" max="360" step="15" value="0"></label>
      <label>図形の倍率（%）<input id="shapeScale" type="number" min="10" max="300" step="10" value="100"></label>
@@ -1285,7 +1297,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
 
  <!-- Phone UI: a separate presentation over the same editing state and actions. -->
  <header class="phone-head" aria-label="スマートフォン用エディター操作">
-   <div class="phone-logo"><img class="phone-logo-image" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="phone-brand">つぶいろ</span><span class="phone-version">v1.40</span></div>
+   <div class="phone-logo"><img class="phone-logo-image" src="data:image/png;base64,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" alt="" aria-hidden="true"><span class="phone-brand">つぶいろ</span><span class="phone-version">v1.43</span></div>
    <div class="phone-head-actions">
      <button type="button" id="phoneUndo" aria-label="元に戻す" title="元に戻す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-2"/></svg></button>
      <button type="button" id="phoneRedo" aria-label="やり直す" title="やり直す"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h2"/></svg></button>
@@ -1323,9 +1335,9 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
   <aside class="panel left" id="sourcePanel" aria-label="元絵とキャンバス設定">
    <div class="section"><h2>01 / 元絵</h2>
     <button class="file-like full primary">画像を読み込む<input id="sourceFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/*"></button>
-    <div class="source-wrap"><canvas id="sourceView" title="切り出し枠の辺・角をドラッグして縦横を調整。枠内で位置を変更できます"></canvas></div>
+    <div class="source-wrap"><canvas id="sourceView" title="範囲ドラッグで切り出し範囲を指定。画像移動で元絵をドラッグ。2本指で拡縮・移動"></canvas></div>
     <div class="source-zoom"><span>拡大</span><button id="sourceZoomOut" title="縮小">−</button><input id="sourceZoom" type="range" min="100" max="1600" step="25" value="100" aria-label="元絵プレビューの拡大率"><button id="sourceZoomIn" title="拡大">＋</button><button id="sourceZoomReset" title="表示を全体に合わせる">全体</button><span id="sourceZoomLabel">100%</span></div><div class="source-info" id="sourceInfo">画像が未選択です</div>
-    <div class="source-four-buttons" role="group" aria-label="元絵の操作"><button id="sourcePick" class="active">元絵スポイト</button><button id="sourceCrop">範囲ドラッグ</button><button id="sourceTrim" title="周囲の白色・透明余白を検出">白余白除去</button><button id="cropReset">範囲を全体に戻す</button></div>
+    <div class="source-four-buttons" role="group" aria-label="元絵の操作"><button id="sourcePick" class="active">元絵スポイト</button><button id="sourceCrop">範囲ドラッグ</button><button id="sourcePan">画像移動</button><button id="sourceTrim" title="周囲の白色・透明余白を検出">白余白除去</button><button id="cropReset">範囲を全体に戻す</button></div><p class="source-touch-help">画像移動：1本指でドラッグ ／ 拡大・縮小と移動：2本指 ／ 範囲枠の移動：範囲ドラッグ</p>
     <div class="crop-settings"><span class="crop-caption">切り出し範囲 <small>px</small></span><div class="crop-grid">
       <label>X <input id="cropX" type="number" min="0" value="0"></label><label>Y <input id="cropY" type="number" min="0" value="0"></label>
       <label>幅 <input id="cropW" type="number" min="1" value="1"></label><label>高さ <input id="cropH" type="number" min="1" value="1"></label>
@@ -1408,7 +1420,7 @@ h3,.field label,.shape-controls>label,.crop-caption,.muted,.hint,.source-info,.o
    </div>
 
    </div>
-   <div class="editor-area" id="editorArea"><div class="canvas-holder"><canvas id="art"></canvas></div></div>
+   <div class="editor-area" id="editorArea"><div class="canvas-holder"><canvas id="art"></canvas><canvas id="brushPreview" aria-hidden="true"></canvas></div></div>
    <div class="canvas-foot">
      <span id="sizeInfo">36 × 32 px</span><label>ズーム <input id="zoom" type="range" min="1" max="64" value="19" step="1"><span id="zoomValue">19x</span></label><button id="fitCanvas" type="button">全体表示</button>
      <label><input id="showGrid" type="checkbox" checked> グリッド</label><label><input id="showCenter" type="checkbox"> 中央線</label><button id="checkTransparent" type="button" title="キャンバス上で完全透明＝オレンジ、半透明＝紫として強調表示">透明マス検査</button><span id="pointInfo">x: — y: —</span><span class="status" id="status">画像を読み込むか、このまま描画してください</span>
@@ -1504,12 +1516,12 @@ let mergeSelection=new Set();
 let selectedFolderIds=new Set();
 let colorLockMode=false,layerLockMode=false;
 let mirrorHorizontal=false,mirrorVertical=false;
-let artHover=null; // cursor position overlay: shown at mirrored locations
+let artHover=null; // Brush-preview hover position (including reflected cells).
 
 let nextFolderId=1;
 let soloLayerPreview=false; // View-only: never mutates layers[].visible or exported artwork
 let soloFolderId=null; // Folder-only preview without altering saved visibility
-const art=$('art'),aCtx=art.getContext('2d',{alpha:true}),srcView=$('sourceView'),svCtx=srcView.getContext('2d');
+const art=$('art'),aCtx=art.getContext('2d',{alpha:true}),brushPreview=$('brushPreview'),brushCtx=brushPreview.getContext('2d'),srcView=$('sourceView'),svCtx=srcView.getContext('2d');
 const pixelCanvas=document.createElement('canvas'),pixelCtx=pixelCanvas.getContext('2d',{willReadFrequently:true});
 const shapeTypes=new Set(['line','rect','ellipse','star','cross','heart','diamond']);
 function msg(t){lastMessage=t;$('status').textContent=t;const toast=$('toast');if(toast){toast.textContent=t;toast.classList.add('show');clearTimeout(msg._timer);msg._timer=setTimeout(()=>toast.classList.remove('show'),3000)}}
@@ -1525,7 +1537,7 @@ function updateUndo(){$('undo').disabled=undoAt<1;$('redo').disabled=undoAt>=und
 function undo(){if(undoAt>0){undoAt--;restore(undoStack[undoAt]);msg('元に戻しました')}updateUndo()}
 function redo(){if(undoAt<undoStack.length-1){undoAt++;restore(undoStack[undoAt]);msg('やり直しました')}updateUndo()}
 function syncDims(){$('gridW').value=state.w;$('gridH').value=state.h;$('sizeInfo').textContent=`${state.w} × ${state.h} マス`;syncCanvasSize()}
-function syncCanvasSize(){state.zoom=Math.min(state.zoom,safeZoomLimit());$('zoom').value=state.zoom;let w=state.w*state.zoom,h=state.h*state.zoom;if(art.width!==w)art.width=w;if(art.height!==h)art.height=h;art.style.width=w+'px';art.style.height=h+'px';pixelCanvas.width=state.w;pixelCanvas.height=state.h;$('zoomValue').textContent=state.zoom+'x'}
+function syncCanvasSize(){state.zoom=Math.min(state.zoom,safeZoomLimit());$('zoom').value=state.zoom;let w=state.w*state.zoom,h=state.h*state.zoom;if(art.width!==w)art.width=w;if(art.height!==h)art.height=h;art.style.width=w+'px';art.style.height=h+'px';pixelCanvas.width=state.w;pixelCanvas.height=state.h;if(brushPreview.width!==w)brushPreview.width=w;if(brushPreview.height!==h)brushPreview.height=h;brushPreview.style.width=w+'px';brushPreview.style.height=h+'px';$('zoomValue').textContent=state.zoom+'x'}
 function renderAll(){draw();renderPalette();renderLayers();$('sizeInfo').textContent=`${state.w} × ${state.h} マス`;updateUndo()}
 function imageDataComposite(layers=state.layers,soloPreview=false){const w=state.w,h=state.h,layerCan=document.createElement('canvas');layerCan.width=w;layerCan.height=h;const layerCtx=layerCan.getContext('2d');pixelCanvas.width=w;pixelCanvas.height=h;pixelCtx.clearRect(0,0,w,h);
  const pal=state.palette.map(h=>rgb(h));
@@ -1558,7 +1570,7 @@ function draw(){if(!art.width)syncCanvasSize();const cell=state.zoom,w=state.w,h
    aCtx.restore();}
   else{aCtx.lineWidth=2;aCtx.strokeStyle='#111';aCtx.setLineDash([5,3]);aCtx.strokeRect(r.x*cell+1,r.y*cell+1,r.w*cell-2,r.h*cell-2);aCtx.strokeStyle='#ffffff';aCtx.setLineDash([5,3]);aCtx.lineDashOffset=4;aCtx.strokeRect(r.x*cell+1,r.y*cell+1,r.w*cell-2,r.h*cell-2);aCtx.setLineDash([]);aCtx.lineDashOffset=0;}
   if(state.selection&&!state.preview?.selection&&['select','colorselect','move'].includes(state.tool))drawTransformHandles(r,cell)}
- drawMirrorCursor();
+ renderBrushPreview();
  updateOverview(d);
 }
 function updateTool(){document.querySelectorAll('#toolset [data-tool], #quickShapesMenu [data-tool]').forEach(b=>b.classList.toggle('active',b.dataset.tool===state.tool));$('toggleShapes').classList.toggle('active',shapeTypes.has(state.tool));if(shapeTypes.has(state.tool))$('shapeCurrent').textContent=({line:'直線',rect:'四角',ellipse:'円',star:'星',cross:'十字',heart:'ハート',diamond:'ダイヤ'})[state.tool];document.querySelectorAll('[data-quick-tool]').forEach(b=>b.classList.toggle('active',b.dataset.quickTool===state.tool));document.querySelector('[data-quick-shapes]')?.classList.toggle('active',shapeTypes.has(state.tool));const cursors={picker:'copy',move:'move',select:'crosshair',pan:'grab'};art.style.cursor=spaceDown?'grab':(cursors[state.tool]||'crosshair');editorArea.style.cursor=(spaceDown||state.tool==='pan')?'grab':'grab'}
@@ -2166,17 +2178,83 @@ function setRangeDataFromTransform(d,box,angleDeg){
  const nx=clamp(x0,0,state.w-1),ny=clamp(y0,0,state.h-1),endx=Math.min(state.w,x1),endy=Math.min(state.h,y1);
  state.selection=outMask?selectionFromMask(outMask):{x:nx,y:ny,w:Math.max(1,endx-nx),h:Math.max(1,endy-ny)};
 }
-function drawMirrorCursor(){
- if(!artHover||(!mirrorHorizontal&&!mirrorVertical)||!['pencil','eraser'].includes(state.tool))return;
- const x=artHover.x,y=artHover.y,n=clamp(num('brushSize',1)|0,1,16),z=state.zoom;
- aCtx.save();aCtx.lineWidth=Math.max(1,Math.min(2.5,z*.13));aCtx.strokeStyle=state.tool==='eraser'?'#ffac9c':'#f9d777';
- aCtx.fillStyle='rgba(253,220,141,.10)';aCtx.setLineDash([Math.max(2,z*.18),Math.max(2,z*.12)]);
- const ids=mirrorIds(x,y);
- for(const i of ids){const mx=i%state.w,my=(i/state.w)|0;if((mx===x&&my===y)||!inSelection(mx,my))continue;
-  const left=mx-Math.floor(n/2),top=my-Math.floor(n/2);
-  aCtx.fillRect(left*z,top*z,n*z,n*z);aCtx.strokeRect(left*z+.5,top*z+.5,n*z-1,n*z-1);
+// User-provided brush sizes have no upper cap. Only traverse the part of the
+// footprint inside the canvas; e.g. a 980-cell brush visits at most w*h cells.
+function brushSizeValue(){
+ const n=Number($('brushSize').value);
+ return Number.isFinite(n)&&n>=1?Math.floor(n):1;
+}
+function forBrushSourceCells(cx,cy,fn){
+ const n=brushSizeValue(),half=Math.floor(n/2);
+ const left=cx-half,top=cy-half;
+ const x0=Math.max(0,left),y0=Math.max(0,top);
+ const x1=Math.min(state.w,cx+n-half),y1=Math.min(state.h,cy+n-half);
+ for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)fn(x,y);
+}
+// The preview and the drawing operation use the same source cells, mirrors,
+// selection clipping, and brush-center rule. This overlay never gets exported.
+function brushFootprintMask(cx,cy){
+ const w=state.w,h=state.h,mask=new Uint8Array(w*h);
+ forBrushSourceCells(cx,cy,(x,y)=>{
+  if(!inSelection(x,y))return;
+  if(!mirrorHorizontal&&!mirrorVertical){mask[index(x,y)]=1;return}
+  for(const i of mirrorIds(x,y))if(inSelection(i%w,(i/w)|0))mask[i]=1;
+ });
+ return mask;
+}
+// Alternating black/white hairline hatching remains legible on both dark and
+// light artwork without replacing any pixel in the editable image.
+const brushHatchTile=document.createElement('canvas');
+brushHatchTile.width=16;brushHatchTile.height=16;
+const hatchCtx=brushHatchTile.getContext('2d');
+hatchCtx.lineWidth=1.5;
+for(const k of [-1,0,1]){
+ hatchCtx.strokeStyle='rgba(7,5,12,.56)';
+ hatchCtx.beginPath();hatchCtx.moveTo(k*16-9,16);hatchCtx.lineTo(k*16+7,0);hatchCtx.stroke();
+ hatchCtx.strokeStyle='rgba(255,255,255,.76)';
+ hatchCtx.beginPath();hatchCtx.moveTo(k*16-7,16);hatchCtx.lineTo(k*16+9,0);hatchCtx.stroke();
+}
+const brushHatch=brushCtx.createPattern(brushHatchTile,'repeat');
+function renderBrushPreview(){
+ if(!brushPreview.width||!brushPreview.height)return;
+ brushCtx.clearRect(0,0,brushPreview.width,brushPreview.height);
+ if(!artHover||artPinch||spaceDown||replaceMode||!['pencil','eraser'].includes(state.tool)||isLayerLocked(activeLayer())||(state.selection&&!inSelection(artHover.x,artHover.y)))return;
+ const w=state.w,h=state.h,z=state.zoom,mask=brushFootprintMask(artHover.x,artHover.y);
+ const erasing=state.tool==='eraser';
+ let count=0;
+ brushCtx.save();
+ // A medium-strength tint conveys tool type, whereas paired dark/light edges
+ // and hatching make the actual footprint visible on ANY artwork luminance.
+ brushCtx.fillStyle=erasing?'rgba(244,82,100,.29)':'rgba(162,103,226,.29)';
+ // Merge consecutive marked cells into row spans so even large brushes render quickly.
+ for(let y=0;y<h;y++){
+  let x=0;
+  while(x<w){while(x<w&&!mask[y*w+x])x++;if(x>=w)break;const start=x;
+   while(x<w&&mask[y*w+x]){x++;count++}
+   const left=start*z,top=y*z,width=(x-start)*z;
+   brushCtx.fillRect(left,top,width,z);
+   if(brushHatch){brushCtx.fillStyle=brushHatch;brushCtx.fillRect(left,top,width,z);brushCtx.fillStyle=erasing?'rgba(244,82,100,.29)':'rgba(162,103,226,.29)'}
+  }
  }
- aCtx.restore();
+ // Trace the exact outer boundary, including nonrectangular selections and
+ // mirrored footprints. Use a dark outer stroke and light inner stroke so
+ // the contour remains legible over white and almost-black pixels alike.
+ brushCtx.beginPath();
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+  const i=y*w+x;if(!mask[i])continue;
+  const lx=x*z,ty=y*z,rx=lx+z,by=ty+z;
+  if(y===0||!mask[i-w]){brushCtx.moveTo(lx,ty);brushCtx.lineTo(rx,ty)}
+  if(y===h-1||!mask[i+w]){brushCtx.moveTo(lx,by);brushCtx.lineTo(rx,by)}
+  if(x===0||!mask[i-1]){brushCtx.moveTo(lx,ty);brushCtx.lineTo(lx,by)}
+  if(x===w-1||!mask[i+1]){brushCtx.moveTo(rx,ty);brushCtx.lineTo(rx,by)}
+ }
+ brushCtx.lineJoin='miter';brushCtx.lineCap='butt';
+ brushCtx.strokeStyle='rgba(12,8,19,.97)';
+ brushCtx.lineWidth=Math.max(2,Math.min(4.5,z*.24));brushCtx.stroke();
+ brushCtx.strokeStyle=erasing?'rgba(255,231,228,1)':'rgba(248,237,255,1)';
+ brushCtx.lineWidth=Math.max(1,Math.min(2.1,z*.105));brushCtx.stroke();
+ brushCtx.restore();
+ $('pointInfo').textContent=`x: ${artHover.x+1} y: ${artHover.y+1} / ブラシ ${brushSizeValue()}×${brushSizeValue()} / ${count}マス`;
 }
 function syncSelectionMoveTargets(){
  const sel=$('selectionMoveTarget');if(!sel)return;
@@ -2216,7 +2294,11 @@ function moveSelectionToLayer(){
  commit();renderAll();msg(`${changed}マスを「${layerName(target)}」へ移動しました`);
 }
 function inSelection(x,y){const s=state.selection;return !s||(x>=s.x&&x<s.x+s.w&&y>=s.y&&y<s.y+s.h&&(!s.mask||!!s.mask[index(x,y)]))}
-function stamp(x,y,mode='pencil'){let n=clamp(num('brushSize',1)|0,1,16),left=x-Math.floor(n/2),top=y-Math.floor(n/2),changed=false;for(let dy=0;dy<n;dy++)for(let dx=0;dx<n;dx++)changed=setCell(left+dx,top+dy,mode==='eraser'?0:state.color)||changed;return changed}
+function stamp(x,y,mode='pencil'){
+ let changed=false;
+ forBrushSourceCells(x,y,(bx,by)=>{changed=setCell(bx,by,mode==='eraser'?0:state.color)||changed});
+ return changed;
+}
 function lineWalk(x0,y0,x1,y1,fn){let dx=Math.abs(x1-x0),dy=-Math.abs(y1-y0),sx=x0<x1?1:-1,sy=y0<y1?1:-1,e=dx+dy;while(true){fn(x0,y0);if(x0===x1&&y0===y1)break;const ee=2*e;if(ee>=dy){e+=dy;x0+=sx}if(ee<=dx){e+=dx;y0+=sy}}}
 function fill(x,y){if(isLayerLocked(activeLayer())||!inSelection(x,y))return false;const arr=activeLayer().pixels,target=arr[index(x,y)],value=state.color;if(target===value)return false;const before=(mirrorHorizontal||mirrorVertical)?arr.slice():null;let q=[index(x,y)],seen=new Uint8Array(arr.length),head=0;seen[q[0]]=1;while(head<q.length){const i=q[head++],xx=i%state.w,yy=(i/state.w)|0;if(arr[i]!==target||!inSelection(xx,yy))continue;arr[i]=value;for(const j of [xx>0?i-1:-1,xx<state.w-1?i+1:-1,yy>0?i-state.w:-1,yy<state.h-1?i+state.w:-1]){if(j>=0&&!seen[j]&&arr[j]===target){seen[j]=1;q.push(j)}}}if(before)applyMirroredDifference(before,arr,true);return true}
 function pickOnArt(x,y){for(let i=0;i<state.layers.length;i++){const l=state.layers[i],v=l.pixels[index(x,y)];if(isLayerVisibleInEditor(l,i)&&l.opacity>0&&v){currentColor(v);msg('色を取得: '+state.palette[v]);return}}currentColor(0);msg('透明を取得しました')}
@@ -2336,7 +2418,7 @@ function handleArtPointerDown(e){
  // Keep floating menus open while editing on the canvas.
  if(e.pointerType==='touch'){
   artPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
-  if(artPointers.size===2){replaceTap=null;touchPinchStart();try{art.setPointerCapture(e.pointerId)}catch(_){};return}
+  if(artPointers.size===2){replaceTap=null;touchPinchStart();artHover=null;renderBrushPreview();try{art.setPointerCapture(e.pointerId)}catch(_){};return}
   if(artPointers.size>2)return;
   if(artPointers.size===1&&['pencil','eraser'].includes(state.tool)&&!isLayerLocked(activeLayer())){
    pendingTouchStroke={id:e.pointerId,layer:state.activeLayer,pixels:activeLayer().pixels.slice(),at:performance.now(),x:e.clientX,y:e.clientY,moved:false};
@@ -2364,10 +2446,10 @@ function handleArtPointerMove(e){
 function handleArtPointerUp(e,cancel=false){
  const pinching=!!artPinch;
  if(e.pointerType==='touch'){artPointers.delete(e.pointerId);if(!artPointers.size)pendingTouchStroke=null}
- if(pinching){replaceTap=null;if(artPointers.size<2)artPinch=null;return}
+ if(pinching){replaceTap=null;if(artPointers.size<2)artPinch=null;artHover=null;renderBrushPreview();return}
  if(replaceTap&&replaceTap.id===e.pointerId){const tap=replaceTap;replaceTap=null;
-  if(!cancel&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<14){const p=getPos(e);applyReplacementAt(p.x,p.y)}return}
- endDraw(e,cancel)
+  if(!cancel&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<14){const p=getPos(e);applyReplacementAt(p.x,p.y)}if(e.pointerType==='touch'){artHover=null;renderBrushPreview()}return}
+ endDraw(e,cancel);if(e.pointerType==='touch'||cancel){artHover=null;renderBrushPreview()}
 }
 // Canvas selection handles: four resize corners and a rotation knob.
 function selectionHandles(s=state.selection){
@@ -2464,7 +2546,7 @@ function duringDraw(e){
  if(drag?.mode==='transform'){updateSelectionTransform(e);return}
  if(!drag){const hit=hitSelectionHandle(e);if(hit)art.style.cursor=hit==='rotate'?'crosshair':(hit==='nw'||hit==='se'?'nwse-resize':'nesw-resize');else{const cursors={picker:'copy',move:'move',select:'crosshair',pan:'grab'};art.style.cursor=spaceDown?'grab':(cursors[state.tool]||'crosshair')}}
  const p=getPos(e);const hoverChanged=!artHover||p.x!==artHover.x||p.y!==artHover.y;artHover=p;$('pointInfo').textContent=`x: ${p.x+1} y: ${p.y+1}`;
- if(!drag){if(hoverChanged&&(mirrorHorizontal||mirrorVertical)&&['pencil','eraser'].includes(state.tool))draw();return}
+ if(!drag){if(hoverChanged)renderBrushPreview();return}
  if(drag.mode==='clear-pending'){drag.end=p;return}
  const old=drag.end;drag.end=p;
  if(drag.mode==='pencil'||drag.mode==='eraser'){if(p.x!==old.x||p.y!==old.y){lineWalk(old.x,old.y,p.x,p.y,(x,y)=>{drag.changed=stamp(x,y,drag.mode)||drag.changed});draw()}}
@@ -2587,8 +2669,10 @@ function syncCrop(){if(!src.img)return;const c=getSourceCrop();src.crop=c;$('cro
 let srcDisplay={x:0,y:0,w:1,h:1};
 function sourceViewportSize(){const r=srcView.getBoundingClientRect();return{w:r.width||1,h:r.height||225}}
 function sourceLayout(){const v=sourceViewportSize(),fit=Math.min((v.w-10)/src.w,(v.h-10)/src.h),factor=fit*src.zoom,rw=src.w*factor,rh=src.h*factor;
- src.panX=clamp(src.panX,-Math.abs(rw-v.w)/2,Math.abs(rw-v.w)/2);
- src.panY=clamp(src.panY,-Math.abs(rh-v.h)/2,Math.abs(rh-v.h)/2);
+ const maxPanX=Math.max(Math.abs(rw-v.w)/2,Math.min(v.w*.24,80));
+ const maxPanY=Math.max(Math.abs(rh-v.h)/2,Math.min(v.h*.24,80));
+ src.panX=clamp(src.panX,-maxPanX,maxPanX);
+ src.panY=clamp(src.panY,-maxPanY,maxPanY);
  return{x:(v.w-rw)/2+src.panX,y:(v.h-rh)/2+src.panY,w:rw,h:rh,factor};
 }
 // Handles are located on crop edges in original-image coordinates. They stay
@@ -2662,7 +2746,7 @@ function zoomSource(next,anchor){next=clamp(Math.round(next*4)/4,1,16);if(!src.i
  src.panX=cx-u*rw-(v.w-rw)/2;src.panY=cy-t*rh-(v.h-rh)/2;drawSource();
 }
 function resetSourceZoom(){src.zoom=1;src.panX=0;src.panY=0;drawSource()}
-function setSourceMode(mode){src.mode=mode;for(const [id,m] of [['sourcePick','pick'],['sourceCrop','crop']])$(id).classList.toggle('active',mode===m);srcView.style.cursor=mode==='pan'?'grab':'crosshair';drawSource()}
+function setSourceMode(mode){src.mode=mode;src.drag=null;for(const [id,m] of [['sourcePick','pick'],['sourceCrop','crop'],['sourcePan','pan']]){$(id).classList.toggle('active',mode===m);$(id).setAttribute('aria-pressed',String(mode===m))}srcView.style.cursor=mode==='pan'?'grab':'crosshair';drawSource()}
 function sampleOriginal(p){const i=(p.y*src.w+p.x)*4,d=src.data;if(d[i+3]<32){currentColor(0);msg('元絵の透明部分を取得しました');return}const hex=colorHex({r:d[i],g:d[i+1],b:d[i+2]});addColor(hex);msg('元絵から '+hex+' を取得しました')}
 function clampInputDimension(id){$(id).value=clamp(num(id,24)|0,1,128)}
 function trimWhite(){if(!src.img){msg('先に元絵を読み込んでください');return}const d=src.data,W=src.w,H=src.h,st=Math.max(1,Math.floor(Math.max(W,H)/2000));let left=W,top=H,right=-1,bottom=-1;for(let y=0;y<H;y+=st)for(let x=0;x<W;x+=st){const i=(y*W+x)*4;if(d[i+3]>32&&(d[i]<246||d[i+1]<246||d[i+2]<246)){left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y)}}if(right<0){msg('白以外の領域を検出できませんでした');return}src.crop={x:left,y:top,w:Math.min(W-left,right-left+st),h:Math.min(H-top,bottom-top+st)};syncCrop();msg('白余白を検出しました。元絵を見て範囲を確認してください')}
@@ -3578,7 +3662,7 @@ $('toggleShapes').onclick=()=>{const on=$('shapeList').classList.toggle('is-open
 art.addEventListener('pointerdown',handleArtPointerDown);art.addEventListener('pointermove',handleArtPointerMove);
 art.addEventListener('pointerup',e=>handleArtPointerUp(e));art.addEventListener('pointercancel',e=>handleArtPointerUp(e,true));
 art.addEventListener('contextmenu',e=>e.preventDefault());
-art.addEventListener('pointerleave',()=>{artHover=null;if(mirrorHorizontal||mirrorVertical)draw()});
+art.addEventListener('pointerleave',()=>{artHover=null;renderBrushPreview()});
 editorArea.addEventListener('wheel',e=>{e.preventDefault();setArtZoom(state.zoom+(e.deltaY<0?1:-1),e.clientX,e.clientY)},{passive:false});
 $('fitCanvas').onclick=fitArt;
 const quickShapesButton=document.querySelector('[data-quick-shapes]');
@@ -3598,22 +3682,46 @@ $('quickShapesClose').onclick=closeQuickShapes;
 quickShapesMenu.addEventListener('click',e=>{const b=e.target.closest('[data-tool]');if(b)setTool(b.dataset.tool)});
 window.addEventListener('resize',positionQuickShapes);
 $('sourceFile').addEventListener('change',e=>loadSource(e.target.files[0]).catch(friendlyErr).finally(()=>e.target.value=''));
+// v1.43: explicit one-finger image pan, plus stable two-finger pan/pinch.
+// The gesture is anchored to the image coordinate under the starting midpoint.
 const sourcePointers=new Map();let sourcePinch=null;
+function sourceLocal(e){const r=srcView.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+function sourceStartPinch(){
+ const [a,b]=[...sourcePointers.values()];const r=srcView.getBoundingClientRect();
+ const center={x:(a.x+b.x)/2-r.left,y:(a.y+b.y)/2-r.top};
+ // Invalidate any in-progress crop/eyedropper operation when a second touch arrives.
+ src.drag=null;
+ sourcePinch={distance:Math.max(1,pointerDistance(a,b)),zoom:src.zoom,center,display:{...srcDisplay}};
+ drawSource();
+}
+function sourceMovePinch(){
+ if(!src.img||!sourcePinch||sourcePointers.size<2)return;
+ const [a,b]=[...sourcePointers.values()],r=srcView.getBoundingClientRect();
+ const center={x:(a.x+b.x)/2-r.left,y:(a.y+b.y)/2-r.top},start=sourcePinch.display;
+ const factor=Math.max(0.01,start.factor);
+ const u=(sourcePinch.center.x-start.x)/factor,v=(sourcePinch.center.y-start.y)/factor;
+ src.zoom=clamp(sourcePinch.zoom*pointerDistance(a,b)/sourcePinch.distance,1,16);
+ const view=sourceViewportSize(),fit=Math.min((view.w-10)/src.w,(view.h-10)/src.h),nextFactor=fit*src.zoom;
+ const rw=src.w*nextFactor,rh=src.h*nextFactor;
+ src.panX=center.x-u*nextFactor-(view.w-rw)/2;
+ src.panY=center.y-v*nextFactor-(view.h-rh)/2;
+ drawSource();
+}
 $('sourceView').addEventListener('pointerdown',e=>{
+ if(!src.img)return;
  if(e.pointerType==='touch'){
-  sourcePointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
-  if(sourcePointers.size===2){
-   src.drag=null;const [a,b]=[...sourcePointers.values()];
-   sourcePinch={startDistance:Math.max(1,pointerDistance(a,b)),startZoom:src.zoom,mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}};
-   try{srcView.setPointerCapture(e.pointerId)}catch(_){};return
-  }
-  if(sourcePointers.size>2)return;
- }
-
- if(!src.img)return;if(e.button!==0&&e.button!==1)return;e.preventDefault();srcView.setPointerCapture(e.pointerId);
+  e.preventDefault();sourcePointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  try{srcView.setPointerCapture(e.pointerId)}catch(_){}
+  if(sourcePointers.size===2){sourceStartPinch();return}
+  if(sourcePointers.size>2||sourcePinch)return;
+ }else if(e.button!==0&&e.button!==1)return;
+ e.preventDefault();try{srcView.setPointerCapture(e.pointerId)}catch(_){}
  const p=sourcePoint(e),pan=e.button===1||e.shiftKey||src.mode==='pan';
  if(pan){src.drag={mode:'pan',startClient:{x:e.clientX,y:e.clientY},startPan:{x:src.panX,y:src.panY}};srcView.style.cursor='grabbing';return}
- if(src.mode==='pick'){sampleOriginal(p);return}
+ if(src.mode==='pick'){
+  // Perform color sampling on release, not down, so two-finger gestures never sample accidentally.
+  src.drag={mode:'pick',startClient:{x:e.clientX,y:e.clientY}};return;
+ }
  const hit=cropHit(e);
  if(hit.kind==='resize'||hit.kind==='move'){
   src.drag={mode:hit.kind,handle:hit.handle,original:{...src.crop},startBoundary:sourceBoundary(e),preview:{...src.crop}};
@@ -3623,13 +3731,10 @@ $('sourceView').addEventListener('pointerdown',e=>{
 });
 $('sourceView').addEventListener('pointermove',e=>{
  if(e.pointerType==='touch'&&sourcePointers.has(e.pointerId))sourcePointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
- if(sourcePinch&&sourcePointers.size>=2){
-  e.preventDefault();const [a,b]=[...sourcePointers.values()],mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2},r=srcView.getBoundingClientRect();
-  zoomSource(sourcePinch.startZoom*pointerDistance(a,b)/sourcePinch.startDistance,{x:mid.x-r.left,y:mid.y-r.top});
-  src.panX+=mid.x-sourcePinch.mid.x;src.panY+=mid.y-sourcePinch.mid.y;sourcePinch.mid=mid;drawSource();return
- }
+ if(sourcePinch&&sourcePointers.size>=2){e.preventDefault();sourceMovePinch();return}
  if(sourcePinch)return;
  if(!src.drag){if(src.img&&src.mode==='crop')srcView.style.cursor=cropHit(e).cursor;return}
+ if(src.drag.mode==='pick')return;
  if(src.drag.mode==='pan'){const d=src.drag;src.panX=d.startPan.x+e.clientX-d.startClient.x;src.panY=d.startPan.y+e.clientY-d.startClient.y;drawSource();return}
  if(src.drag.mode==='resize'||src.drag.mode==='move'){editSourceCrop(src.drag,e);return}
  const a=src.drag.start,b=sourcePoint(e);
@@ -3637,15 +3742,21 @@ $('sourceView').addEventListener('pointermove',e=>{
 });
 $('sourceView').addEventListener('pointerup',e=>{
  if(e.pointerType==='touch')sourcePointers.delete(e.pointerId);
- if(sourcePinch){if(sourcePointers.size<2)sourcePinch=null;return}
+ if(sourcePinch){if(sourcePointers.size<2)sourcePinch=null;src.drag=null;srcView.style.cursor=src.mode==='pan'?'grab':'crosshair';return}
  if(!src.drag)return;
- if(src.drag.preview){
-  src.crop=src.drag.preview;src.drag=null;syncCrop();
-  srcView.style.cursor=src.mode==='crop'?cropHit(e).cursor:'crosshair';
-  msg('切り出し範囲を変更しました。「元絵から再生成」で反映できます');
- }else{src.drag=null;srcView.style.cursor=src.mode==='pan'?'grab':'crosshair';drawSource()}
+ if(src.drag.mode==='pick'){
+  const d=src.drag;src.drag=null;
+  if(Math.hypot(e.clientX-d.startClient.x,e.clientY-d.startClient.y)<10)sampleOriginal(sourcePoint(e));
+  return;
+ }
+ if(src.drag.preview){src.crop=src.drag.preview;src.drag=null;syncCrop();srcView.style.cursor=src.mode==='crop'?cropHit(e).cursor:'crosshair';msg('切り出し範囲を変更しました。「元絵から再生成」で反映できます')}
+ else{src.drag=null;srcView.style.cursor=src.mode==='pan'?'grab':'crosshair';drawSource()}
 });
-$('sourceView').addEventListener('pointercancel',e=>{if(e.pointerType==='touch')sourcePointers.delete(e.pointerId);if(sourcePointers.size<2)sourcePinch=null;src.drag=null;srcView.style.cursor=src.mode==='pan'?'grab':'crosshair';syncCrop()});
+$('sourceView').addEventListener('pointercancel',e=>{
+ if(e.pointerType==='touch')sourcePointers.delete(e.pointerId);
+ if(sourcePointers.size<2)sourcePinch=null;
+ src.drag=null;srcView.style.cursor=src.mode==='pan'?'grab':'crosshair';syncCrop();
+});
 $('sourceView').addEventListener('contextmenu',e=>e.preventDefault());
 $('sourceView').addEventListener('wheel',e=>{
  if(!src.img)return;e.preventDefault();const r=srcView.getBoundingClientRect();zoomSource(src.zoom*(e.deltaY<0?1.25:0.8),{x:e.clientX-r.left,y:e.clientY-r.top});
@@ -3656,6 +3767,7 @@ $('sourceZoomOut').onclick=()=>zoomSource(src.zoom-.25);
 $('sourceZoomReset').onclick=resetSourceZoom;
 $('sourcePick').onclick=()=>setSourceMode('pick');
 $('sourceCrop').onclick=()=>setSourceMode('crop');
+$('sourcePan').onclick=()=>setSourceMode('pan');
 
 $('sourceTrim').onclick=trimWhite;$('cropReset').onclick=()=>{if(!src.img)return;src.crop={x:0,y:0,w:src.w,h:src.h};syncCrop()};
 for(const id of ['cropX','cropY','cropW','cropH'])$(id).addEventListener('change',()=>{if(!src.img)return;src.crop={x:num('cropX')|0,y:num('cropY')|0,w:num('cropW')|0,h:num('cropH')|0};syncCrop()});
@@ -3664,6 +3776,8 @@ for(const id of ['gridW','gridH','colorCount'])$(id).addEventListener('change',e
 function refreshPrecisionOptions(){$('precisionOptions').hidden=$('sampleMode').value!=='precision'}
 $('sampleMode').addEventListener('change',refreshPrecisionOptions);refreshPrecisionOptions();
 $('applySize').onclick=()=>resizeGrid(num('gridW'),num('gridH'));$('regenerate').onclick=generateFromSource;for(const id of ['edgeKeep','shapeWeight'])$(id).oninput=()=>{$(id+'Value').textContent=$(id).value};
+$('brushSize').addEventListener('input',renderBrushPreview);
+$('brushSize').addEventListener('change',renderBrushPreview);
 $('quickMirrorHorizontal').onclick=()=>$('mirrorHorizontal').click();
 $('quickMirrorVertical').onclick=()=>$('mirrorVertical').click();
 $('mirrorHorizontal').onclick=()=>{mirrorHorizontal=!mirrorHorizontal;refreshMirrorButtons();draw();msg('左右ミラー '+(mirrorHorizontal?'ON':'OFF'))};
@@ -3672,8 +3786,8 @@ $('paletteLockMode').onclick=()=>{colorLockMode=!colorLockMode;renderPalette();m
 $('selectCurrentColor').onclick=()=>{if(!state.color){msg('透明以外の色を選択してください');return}selectColorRange(0,false,state.color)};
 $('outlineColor').addEventListener('change',e=>{e.target.dataset.selectedHex=state.palette[Number(e.target.value)]||'';renderOutlineColorPicker()});
 $('outlineColorTrigger').onclick=()=>{const m=$('outlineColorMenu');m.hidden=!m.hidden;$('outlineColorTrigger').setAttribute('aria-expanded',String(!m.hidden));};
-$('replaceApply').onclick=()=>{replaceMode=!replaceMode;syncColorOpsUI();msg(replaceMode?(state.selection?'置換モード: 選択範囲内で、キャンバス色を選択中のパレット色へ置換します':'置換モードON: 範囲選択してから、選択範囲内をタップしてください'):'一括置換モードを終了しました')};
-$('replaceIndicatorClose').onclick=()=>{replaceMode=false;replaceTap=null;syncColorOpsUI();msg('一括置換モードを終了しました')};
+$('replaceApply').onclick=()=>{replaceMode=!replaceMode;syncColorOpsUI();renderBrushPreview();msg(replaceMode?(state.selection?'置換モード: 選択範囲内で、キャンバス色を選択中のパレット色へ置換します':'置換モードON: 範囲選択してから、選択範囲内をタップしてください'):'一括置換モードを終了しました')};
+$('replaceIndicatorClose').onclick=()=>{replaceMode=false;replaceTap=null;syncColorOpsUI();renderBrushPreview();msg('一括置換モードを終了しました')};
 $('similarApply').onclick=mergeSimilarPaletteColors;$('outlineApply').onclick=makeOutline;
 $('similarTolerance').oninput=e=>$('similarToleranceLabel').textContent=e.target.value;
 $('layerLockMode').onclick=()=>{layerLockMode=!layerLockMode;renderLayers();msg(layerLockMode?'レイヤーロックモード: 名前を押してロックを切替':'レイヤーロックモードを終了しました')};
@@ -3731,7 +3845,6 @@ $('layerDelete').onclick=()=>{
  const indices=mergeSelection.size?[...mergeSelection].filter(i=>i>=0&&i<state.layers.length).sort((a,b)=>a-b):[state.activeLayer];
  if(!indices.length)return;
  if(indices.some(i=>isLayerLocked(state.layers[i]))){msg('ロック中のレイヤーが含まれるため削除できません');return}
- if(!confirm(`選択した ${indices.length} 枚のレイヤーを削除しますか？\nCtrl+Zで元に戻せます。`))return;
  const chosen=new Set(indices),last=state.layers[state.activeLayer],removed=indices.length;
  state.layers=state.layers.filter((_,i)=>!chosen.has(i));
  if(!state.layers.length)state.layers=[{name:'レイヤー 1',visible:true,opacity:1,pixels:new Uint16Array(state.w*state.h),folderId:null}];
@@ -3746,7 +3859,6 @@ $('folderDelete').onclick=()=>{
  const ids=new Set(targets.map(f=>f.id));
  const included=state.layers.filter(l=>ids.has(l.folderId));
  if(targets.some(f=>f.locked)||included.some(isLayerLocked)){msg('ロック中のフォルダまたはレイヤーを含むため削除できません');return}
- if(!confirm(`${targets.length}個のフォルダと、中にある${included.length}枚のレイヤーを削除しますか？\nフォルダ解除とは異なり、中身も削除されます。\nCtrl+Zで元に戻せます。`))return;
  state.folders=state.folders.filter(f=>!ids.has(f.id));
  state.layers=state.layers.filter(l=>!ids.has(l.folderId));
  if(!state.layers.length)state.layers=[{name:'レイヤー 1',visible:true,opacity:1,pixels:new Uint16Array(state.w*state.h),folderId:null}];
@@ -3831,7 +3943,7 @@ window.addEventListener('resize',updateLayersHeight);updateLayersHeight();
 
 document.addEventListener('keydown',keys);window.addEventListener('resize',drawSource);window.addEventListener('resize',scheduleReplaceIndicatorPosition);if(window.ResizeObserver){new ResizeObserver(drawSource).observe(srcView);new ResizeObserver(scheduleReplaceIndicatorPosition).observe($('overviewPanel'))}new MutationObserver(scheduleReplaceIndicatorPosition).observe($('overviewPanel'),{attributes:true,attributeFilter:['class']});
 
-/* v1.40: phone controls reuse the original tool, history and panel functions. */
+/* v1.41: phone controls reuse the original tool, history and panel functions. */
 function syncPhoneState(){
  if(!phoneLayoutActive())return;
  document.querySelectorAll('[data-phone-tool]').forEach(b=>{const active=b.dataset.phoneTool===state.tool;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
